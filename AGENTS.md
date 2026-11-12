@@ -58,6 +58,13 @@ See [README_AGENT_SKILLS.md](README_AGENT_SKILLS.md) for the shared installer,
 resource contract, and rationale. Use `ionbus_utils.agent_skill` to deploy one
 package's skill at a time. Use Graphify's own installer for Graphify skills.
 
+Graphify's installer owns the `## graphify` sections in this file and root
+`CLAUDE.md`, plus the registration in `.claude/CLAUDE.md`. Installing again or
+upgrading can replace those sections. Keep project-specific instructions
+outside them and preserve the root `CLAUDE.md` import of `@AGENTS.md`.
+The platform-specific generated sections can overlap; maintain them through
+Graphify's installer rather than editing their copies to match by hand.
+
 Agent prompt forms for incremental deep refresh:
 
 - Codex: `$graphify . --update --mode deep`

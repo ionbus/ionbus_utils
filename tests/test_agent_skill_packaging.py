@@ -38,6 +38,16 @@ def built_artifacts(tmp_path_factory):
             ".ruff_cache",
         ),
     )
+    # Keep the build small while supplying real generated-output inputs. If
+    # package discovery or data globs regress, the archive assertions must fail.
+    graph_output = checkout / "graphify-out"
+    graph_output.mkdir()
+    (graph_output / "graph.json").write_text(
+        '{"nodes": [], "links": []}\n', encoding="utf-8"
+    )
+    (graph_output / "GRAPH_REPORT.md").write_text(
+        "# Graphify packaging test output\n", encoding="utf-8"
+    )
     environment = dict(
         os.environ, GIT_DESCRIBE_TAG="0.0.0", PYTHONDONTWRITEBYTECODE="1"
     )
@@ -58,7 +68,9 @@ def built_artifacts(tmp_path_factory):
 
 
 def test_wheel_and_sdist_package_guides_without_graph_outputs(built_artifacts):
-    wheel, sdist, _ = built_artifacts
+    wheel, sdist, checkout = built_artifacts
+    assert (checkout / "graphify-out" / "graph.json").is_file()
+    assert (checkout / "graphify-out" / "GRAPH_REPORT.md").is_file()
     resources = [
         "README.md",
         "README_AI.md",
@@ -80,6 +92,8 @@ def test_wheel_and_sdist_package_guides_without_graph_outputs(built_artifacts):
         names = set(bundle.namelist())
     for resource in resources:
         assert "ionbus_utils/" + resource in names
+    # Development-file exclusions apply to the runtime wheel. A source archive
+    # can contain tests; generated Graphify outputs must be absent from both.
     assert not any(
         "graphify-out" in name or "/tests/" in name for name in names
     )

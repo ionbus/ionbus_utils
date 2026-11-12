@@ -91,6 +91,14 @@ graphify install --project --platform codex
 graphify install --project --platform agents
 ```
 
+The installer also manages the `## graphify` sections in root `AGENTS.md` and
+`CLAUDE.md`, and the skill registration in `.claude/CLAUDE.md`. Their wording can
+differ by platform. Reinstalling or upgrading replaces these generated sections,
+so keep custom project instructions outside them. Preserve `@AGENTS.md` in root
+`CLAUDE.md`; removing its generated Graphify section by hand is only temporary,
+since the Claude installer adds it again. Use Graphify's own installer to refresh
+its instructions and references.
+
 Graphify 0.9.69's project `codex` target installs its Codex instructions and hook
 under `.codex/`. Its `agents` target also installs the skill in `.agents/skills/`,
 the directory current Codex uses for project skill discovery. The extra command
