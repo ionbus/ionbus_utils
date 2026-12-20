@@ -137,12 +137,6 @@
     "ast_hash": "8b22588b2ac1a399398821a2bc3c3ee2",
     "semantic_hash": ""
   },
-  "release.sh": {
-    "mtime": 1797799460.980825,
-    "seen": 1797799462.652182,
-    "ast_hash": "ff4c23653a961a8c291719498486e079",
-    "semantic_hash": ""
-  },
   "setup.py": {
     "mtime": 1797799460.9809844,
     "seen": 1797799462.652182,
@@ -396,9 +390,9 @@
     "semantic_hash": "76ee56a2dbf08447032985c5515e1ab0"
   },
   "README_AI.md": {
-    "mtime": 1797799460.9798872,
-    "seen": 1797799462.6521971,
-    "ast_hash": "a3ce24e9c97b5e31f25ea575816b2074",
+    "mtime": 1797799915.7492812,
+    "seen": 1797799916.42289,
+    "ast_hash": "977498979873da262917bc3f8d2fd91f",
     "semantic_hash": ""
   },
   "README_PIP.md": {
@@ -438,15 +432,15 @@
     "semantic_hash": ""
   },
   "tests/test_release.py": {
-    "mtime": 1797799460.981273,
-    "seen": 1797799462.652191,
-    "ast_hash": "b2dadce2e0e4c7d11481ed855104bee6",
+    "mtime": 1797799915.749046,
+    "seen": 1797799916.42272,
+    "ast_hash": "34c7ee34c80baae46d961fd687bd2395",
     "semantic_hash": ""
   },
   "RELEASING.md": {
-    "mtime": 1797799460.9814978,
-    "seen": 1797799462.6521978,
-    "ast_hash": "ac3f96f8842768767834ae5856c923f7",
+    "mtime": 1797799915.7494123,
+    "seen": 1797799916.422903,
+    "ast_hash": "7eddaec4be77045c8fdf9010148b4eed",
     "semantic_hash": ""
   },
   "requirements.txt": {

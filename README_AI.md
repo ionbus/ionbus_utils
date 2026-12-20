@@ -332,8 +332,8 @@ legacy policy and preserves the Utils parser and exceptions. The legacy
 CLI runs `git push --tags` unless given `--name-only`.
 
 To preview a package release in this checkout, run
-`./release.sh build --tag --dry-run` or `release.bat build --tag --dry-run`.
-These wrappers use the installed IonBus Build CLI with standard rules.
+`ionbus-build release build --tag --dry-run` from the repository root.
+Use the installed CLI directly on all platforms with standard marker rules.
 Read [RELEASING.md](RELEASING.md) before executing a release. Never
 create a tag, publish or push on a preview request.
 

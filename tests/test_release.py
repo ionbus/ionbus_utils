@@ -18,18 +18,13 @@ def _run(
 ) -> subprocess.CompletedProcess[str]:
     env = dict(os.environ)
     env.pop("PYTHONPATH", None)
-    for key in ("ENV_NAME", "CONDA_PREFIX", "VIRTUAL_ENV"):
+    for key in ("CONDA_PREFIX", "VIRTUAL_ENV"):
         env.pop(key, None)
     if prefix:
         env["VIRTUAL_ENV"] = prefix
     env["PATH"] = str(Path(sys.executable).parent) + os.pathsep + env["PATH"]
-    script = (
-        ["cmd", "/c", "release.bat"]
-        if os.name == "nt"
-        else ["bash", "release.sh"]
-    )
     return subprocess.run(
-        [*script, *args],
+        ["ionbus-build", "release", *args],
         cwd=repo,
         env=env,
         capture_output=True,
@@ -40,11 +35,8 @@ def _run(
 
 @pytest.fixture
 def repo(tmp_path: Path) -> Path:
-    """Copy the scripts, with no user's tags or publishing configuration."""
-    for name in ("release.bat", "release.sh", "pyproject.toml"):
-        dest = tmp_path / name
-        dest.parent.mkdir(exist_ok=True)
-        shutil.copy(ROOT / name, dest)
+    """Use the Utils configuration in a disposable Git repository."""
+    shutil.copy(ROOT / "pyproject.toml", tmp_path)
     subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
     subprocess.run(["git", "add", "."], cwd=tmp_path, check=True)
     subprocess.run(

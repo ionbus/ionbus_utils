@@ -5,22 +5,22 @@ Activate a Python 3.11+ environment with setuptools 71+, wheel and
 Client for Conda releases. See the [IonBus Build guide](https://github.com/ionbus/ionbus_build#build-and-publish)
 for setup, credentials, release modes and recovery.
 
-The wrappers invoke the installed helper with the active Python.
-On Windows replace `./release.sh` with `release.bat`. With no arguments
-they build only the Python packages for the current tag.
+Run the installed CLI directly from the repository root on Windows,
+macOS or Linux. Always specify a mode. For example, use
+`ionbus-build release build-pip` for a Python-only build of the current tag.
 
 1. Run `python -m pytest tests/ -q`. Check the release commit on a clean
    `main`. Use a subject marker such as `#minor` for the intended increment.
-   The wrapper uses standard IonBus Build rules. The legacy
+   The CLI uses standard IonBus Build rules. The legacy
    `git_utils.auto_tag` command pushes all local tags and is unnecessary.
-2. Run `./release.sh build --tag --dry-run`. Verify the proposed tag and
+2. Run `ionbus-build release build --tag --dry-run`. Verify the proposed tag and
    filenames. Make sure the release commit is on `origin/main` before
    publishing.
-3. Run `./release.sh build --tag` to create an annotated local tag and build
+3. Run `ionbus-build release build --tag` to create an annotated local tag and build
    the wheel, source archive and Conda package. If HEAD is already tagged,
    omit `--tag`. Inspect `dist/` and `dist/conda/noarch/`.
-4. Preview with `./release.sh send --dry-run`. When ready to publish, run
-   `./release.sh send`. Conda uploads first. If interrupted, check the
+4. Preview with `ionbus-build release send --dry-run`. When ready to publish, run
+   `ionbus-build release send`. Conda uploads first. If interrupted, check the
    destinations before retrying. Use `send-pip` or `send-conda` for a
    wholly outstanding destination.
 5. Push the specific tag using the command printed on success. Verify the
