@@ -31,7 +31,16 @@ Keep its parent directory on the import path. A fresh checkout reports
 Source builds and editable installs require Python 3.11 or later.
 [IonBus Build](https://github.com/ionbus/ionbus_build) supplies the
 build version and the version calculations behind the existing Git API.
-See [Releasing IonBus Utils](RELEASING.md) for the maintainer workflow.
+See [Releasing IonBus Utils](RELEASING.md) for package-specific checks.
+
+For a new release, follow the [IonBus Build release guide](https://github.com/ionbus/ionbus_build#build-and-publish).
+From the repository root on Python 3.11+, preview the release with
+`ionbus-build release all --tag --push --dry-run`. When ready to build,
+publish to Conda and PyPI, and push the release tag, run
+
+```bash
+ionbus-build release all --tag --push
+```
 
 ## Agent Skills
 

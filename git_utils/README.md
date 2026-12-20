@@ -94,8 +94,9 @@ remote URL, and recursive submodule status.
 ### Tag Management
 
 These functions retain the original Utils behavior. For a package release
-use the [shared release workflow](../RELEASING.md). It has separate
-standard marker rules and leaves Git pushes to the maintainer.
+use the [shared release workflow](../RELEASING.md). It uses standard
+marker rules. With `--push` it pushes only the release tag after all
+requested uploads succeed.
 
 #### `get_latest_tag(repo_dir, num_prev_commits=2, use_log=False)`
 Returns the latest git tag, or `None` if not found.
