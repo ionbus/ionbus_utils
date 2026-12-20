@@ -1,17 +1,15 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ENV_NAME="${ENV_NAME:-pixi_313_pd22}"
-RUN_ENV="${HOME}/bin/python_env_management/run_env.sh"
 MODE="${1:-build-pip}"
 TAG_FLAG=""
 ANY_BRANCH=""
 ALLOW_DIRTY=""
-CREATED_TAG=""
 RELEASE_TAG=""
 ANACONDA_USER="ionbus"
 
 usage() {
+  echo "Activate a Pixi, Conda, or virtual environment before releasing."
   echo "Usage:"
   echo "  $0 [all|build|send|build-pip|send-pip|build-conda|send-conda]"
   echo "     [--tag] [--any-branch] [--allow-dirty]"
@@ -42,9 +40,14 @@ for arg in "${@:2}"; do
   esac
 done
 
-if [[ ! -x "$RUN_ENV" ]]; then
-  echo "ERROR: could not find run_env.sh at $RUN_ENV"
-  exit 1
+# Preserve the optional named-environment override for existing automation.
+if [[ -n "${ENV_NAME:-}" ]]; then
+  runner="$HOME/bin/python_env_management/run_env.sh"
+  if [[ ! -x "$runner" ]]; then
+    echo "ERROR: ENV_NAME requires $runner" >&2
+    exit 1
+  fi
+  exec env -u ENV_NAME "$runner" "$ENV_NAME" bash "$0" "$@"
 fi
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -99,39 +102,11 @@ verify_head_tag() {
   fi
 }
 
-get_next_tag_name() {
-  local output tag
-
-  output="$(
-    "$RUN_ENV" "$ENV_NAME" \
-      python3 -m ionbus_utils.git_utils.auto_tag . --name-only 2>&1
-  )"
-  tag="$(
-    printf '%s\n' "$output" \
-      | sed -nE "s/.*tag='([^']+)'.*/\1/p" \
-      | tail -n 1
-  )"
-  if [[ -z "$tag" ]]; then
-    tag="$(printf '%s\n' "$output" | awk 'NF { print }' | tail -n 1)"
-  fi
-  printf '%s\n' "$tag"
-}
-
 maybe_tag_release() {
   if [[ "$TAG_FLAG" == "--tag" ]]; then
     verify_clean_tree
-    CREATED_TAG="$(get_next_tag_name)"
-    if [[ -z "$CREATED_TAG" ]]; then
-      echo "ERROR: failed to compute new tag name"
-      exit 1
-    fi
-    if git rev-parse -q --verify "refs/tags/$CREATED_TAG" >/dev/null; then
-      echo "ERROR: tag '$CREATED_TAG' already exists locally"
-      exit 1
-    fi
-    git tag -a "$CREATED_TAG" -m "auto-tag $CREATED_TAG"
-    verify_head_tag "$CREATED_TAG"
-    echo "Created local tag: $CREATED_TAG"
+    python tools/release_context.py --tag
+    verify_head_tag
   fi
 }
 
@@ -158,7 +133,7 @@ cleanup_conda_artifacts() {
 verify_python_artifacts() {
   local tag="$1"
 
-  "$RUN_ENV" "$ENV_NAME" python3 - "$tag" <<'PY' || {
+  python - "$tag" <<'PY' || {
 import pathlib
 import sys
 
@@ -181,7 +156,7 @@ PY
 verify_built_package_versions() {
   local tag="$1"
 
-  "$RUN_ENV" "$ENV_NAME" python3 - "$tag" <<'PY' || {
+  python - "$tag" <<'PY' || {
 import email.parser
 import io
 import pathlib
@@ -270,20 +245,20 @@ build_pip_artifacts() {
   tag="$RELEASE_TAG"
   cleanup_python_artifacts
 
-  if "$RUN_ENV" "$ENV_NAME" python3 -c "import build" >/dev/null 2>&1; then
-    if ! "$RUN_ENV" "$ENV_NAME" python3 -m build \
+  if python -c "import build" >/dev/null 2>&1; then
+    if ! python -m build \
       --no-isolation \
       --skip-dependency-check; then
-      "$RUN_ENV" "$ENV_NAME" python3 setup.py sdist bdist_wheel
+      python setup.py sdist bdist_wheel
     fi
   else
-    "$RUN_ENV" "$ENV_NAME" python3 setup.py sdist bdist_wheel
+    python setup.py sdist bdist_wheel
   fi
 
-  if "$RUN_ENV" "$ENV_NAME" python3 -c "import twine" >/dev/null 2>&1; then
-    "$RUN_ENV" "$ENV_NAME" python3 -m twine check dist/*
+  if python -c "import twine" >/dev/null 2>&1; then
+    python -m twine check dist/*
   else
-    echo "WARNING: twine is not installed in $ENV_NAME; skipping twine check"
+    echo "WARNING: twine is not installed in the active environment; skipping twine check"
   fi
 
   verify_python_artifacts "$tag"
@@ -292,39 +267,21 @@ build_pip_artifacts() {
 }
 
 get_conda_build_exe() {
-  local conda_build_exe
-
-  conda_build_exe="$(
-    "$RUN_ENV" "$ENV_NAME" which conda-build 2>/dev/null || true
-  )"
-  if [[ -n "$conda_build_exe" ]]; then
-    printf '%s\n' "$conda_build_exe"
-    return 0
+  if command -v conda-build >/dev/null; then
+    command -v conda-build
+  elif command -v conda >/dev/null; then
+    echo conda
+  else
+    echo "ERROR: conda-build and conda are missing from PATH" >&2
+    return 1
   fi
-  if command -v conda >/dev/null 2>&1; then
-    printf '%s\n' "conda"
-    return 0
-  fi
-  echo "ERROR: conda-build is not available in $ENV_NAME and conda is not on PATH"
-  exit 1
 }
 
 get_anaconda_exe() {
-  local anaconda_exe
-
-  anaconda_exe="$(
-    "$RUN_ENV" "$ENV_NAME" which anaconda 2>/dev/null || true
-  )"
-  if [[ -n "$anaconda_exe" ]]; then
-    printf '%s\n' "$anaconda_exe"
-    return 0
-  fi
-  if command -v anaconda >/dev/null 2>&1; then
-    printf '%s\n' "anaconda"
-    return 0
-  fi
-  echo "ERROR: anaconda-client is not available in $ENV_NAME and anaconda is not on PATH"
-  exit 1
+  command -v anaconda || {
+    echo "ERROR: anaconda-client is missing from PATH" >&2
+    return 1
+  }
 }
 
 get_conda_output_path() {
@@ -391,7 +348,7 @@ send_pip_artifacts() {
   verify_python_artifacts "$tag"
   verify_built_package_versions "$tag"
 
-  "$RUN_ENV" "$ENV_NAME" python3 -m twine upload dist/*
+  python -m twine upload dist/*
 }
 
 send_conda_artifacts() {
@@ -430,6 +387,11 @@ all_release() {
   echo "Version/tag used: $RELEASE_TAG"
 }
 
+if ! command -v python >/dev/null; then
+  echo "ERROR: Activate a Python environment before releasing." >&2
+  exit 1
+fi
+python tools/release_context.py
 [[ -n "$ANY_BRANCH" ]] || verify_main_branch
 maybe_tag_release
 
