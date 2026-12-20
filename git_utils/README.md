@@ -10,7 +10,7 @@ management.
       + [`get_git_command_output_as_string(git_command, repo_dir=None)`](#get_git_command_output_as_stringgit_command-repo_dirnone)
       + [`get_git_command_output(git_command, repo_dir=None)`](#get_git_command_outputgit_command-repo_dirnone)
       + [`run_many_git_commands(commands, repo_dir=None, throw_on_error=False, verbose=False)`](#run_many_git_commandscommands-repo_dirnone-throw_on_errorfalse-verbosefalse)
-   * [Status & Branch Information](#status-branch-information)
+   * [Status and Branch Information](#status-and-branch-information)
       + [`git_status_summary()`](#git_status_summary)
       + [`log_git_status()`](#log_git_status)
       + [`get_current_branch(base_dir=None)`](#get_current_branchbase_dirnone)
@@ -66,7 +66,7 @@ success, results = run_many_git_commands([
 ], repo_dir="/path/to/repo")
 ```
 
-### Status & Branch Information
+### Status and Branch Information
 
 #### `git_status_summary()`
 Returns a filtered summary of `git status`, excluding boilerplate lines.

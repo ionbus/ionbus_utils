@@ -16,6 +16,15 @@ Or install from source:
 pip install -e .
 ```
 
+## Agent skills
+
+Read the installed API guide or install a project skill for Codex and Claude Code.
+
+```bash
+python -m ionbus_utils.agent_skill show ionbus_utils
+python -m ionbus_utils.agent_skill install ionbus_utils --platform all --project .
+```
+
 ## Modules
 
 | Module | Description |

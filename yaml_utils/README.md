@@ -57,7 +57,7 @@ A Pydantic BaseModel extension that adds YAML support, automatic parent-child re
 ### Python Version Compatibility
 
 - **Python 3.10+**: Works out of the box
-- **Python 3.8 and 3.9**: Requires `eval-type-backport` package
+- **Python 3.9**: Requires `eval-type-backport` package
   ```bash
   conda install -c conda-forge eval-type-backport
   ```
@@ -582,7 +582,7 @@ print(new_yaml)
 ## Running Tests
 
 ```bash
-conda run -n your_env python test_pdyaml.py
+python -m pytest tests/test_yaml_utils.py
 ```
 
 ## License
