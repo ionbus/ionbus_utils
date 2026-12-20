@@ -1,8 +1,5 @@
 """Inspect actual distributions and import resources from a built wheel."""
 
-# Pytest fixtures supply the argument types; test names describe each behavior.
-# ruff: noqa: ANN001, ANN201, D103
-
 from __future__ import annotations
 
 import os
@@ -17,7 +14,10 @@ import pytest
 
 
 @pytest.fixture(scope="module")
-def built_artifacts(tmp_path_factory):
+def built_artifacts(
+    tmp_path_factory: pytest.TempPathFactory,
+) -> tuple[Path, Path, Path]:
+    """Build both archives from a checkout without Git metadata."""
     source = Path(__file__).resolve().parents[1]
     workspace = tmp_path_factory.mktemp("agent_skill_build")
     checkout = workspace / "checkout"
@@ -49,7 +49,9 @@ def built_artifacts(tmp_path_factory):
         "# Graphify packaging test output\n", encoding="utf-8"
     )
     environment = dict(
-        os.environ, GIT_DESCRIBE_TAG="0.0.0", PYTHONDONTWRITEBYTECODE="1"
+        os.environ,
+        IONBUS_BUILD_VERSION_IONBUS_UTILS="1.5.0.0",
+        PYTHONDONTWRITEBYTECODE="1",
     )
     build = subprocess.run(
         [sys.executable, "-B", "setup.py", "sdist", "bdist_wheel"],
@@ -67,7 +69,10 @@ def built_artifacts(tmp_path_factory):
     )
 
 
-def test_wheel_and_sdist_package_guides_without_graph_outputs(built_artifacts):
+def test_wheel_and_sdist_package_guides_without_graph_outputs(
+    built_artifacts: tuple[Path, Path, Path],
+) -> None:
+    """Keep guides and version files in both archives, excluding graph data."""
     wheel, sdist, checkout = built_artifacts
     assert (checkout / "graphify-out" / "graph.json").is_file()
     assert (checkout / "graphify-out" / "GRAPH_REPORT.md").is_file()
@@ -76,6 +81,7 @@ def test_wheel_and_sdist_package_guides_without_graph_outputs(built_artifacts):
         "README_AI.md",
         "README_PIP.md",
         "README_AGENT_SKILLS.md",
+        "RELEASING.md",
         "logging.md",
         "cache_utils.md",
         "file_utils.md",
@@ -90,6 +96,11 @@ def test_wheel_and_sdist_package_guides_without_graph_outputs(built_artifacts):
     ]
     with zipfile.ZipFile(wheel) as bundle:
         names = set(bundle.namelist())
+        metadata = bundle.read(
+            "ionbus_utils-1.5.0.0.dist-info/METADATA"
+        ).decode()
+        assert "Requires-Dist: ionbus-build" in metadata
+        assert "ionbus_utils/setup.py" not in names
     for resource in resources:
         assert "ionbus_utils/" + resource in names
     # Development-file exclusions apply to the runtime wheel. A source archive
@@ -103,20 +114,23 @@ def test_wheel_and_sdist_package_guides_without_graph_outputs(built_artifacts):
         source_names = {
             "/".join(name.split("/")[1:]) for name in bundle.getnames()
         }
+    assert {"requirements.txt", "_version.py"} <= source_names
     for resource in resources:
         assert resource in source_names
     assert not any("graphify-out" in name for name in source_names)
 
 
 def test_guide_and_linked_resource_readable_from_wheel(
-    built_artifacts, tmp_path
-):
+    built_artifacts: tuple[Path, Path, Path], tmp_path: Path
+) -> None:
+    """Read resources without depending on an installed copy."""
     wheel, _, _ = built_artifacts
     script = (
         "import sys; sys.path.insert(0, sys.argv[1]); "
         "from ionbus_utils.agent_skill import read_resource; "
         "import ionbus_utils; "
         "assert '.whl' in ionbus_utils.__file__; "
+        "assert ionbus_utils.__version__ == '1.5.0.0'; "
         "assert 'ionbus_utils' in read_resource('ionbus_utils'); "
         "assert 'logger' in read_resource('ionbus_utils', 'logging.md'); "
         "print('wheel resource imports passed')"
@@ -134,12 +148,17 @@ def test_guide_and_linked_resource_readable_from_wheel(
     assert result.returncode == 0, result.stdout + result.stderr
 
 
-def test_editable_install_reads_source_guides(built_artifacts, tmp_path):
+def test_editable_install_reads_source_guides(
+    built_artifacts: tuple[Path, Path, Path], tmp_path: Path
+) -> None:
+    """Read guides from an editable checkout with the generated version."""
     _, _, checkout = built_artifacts
     editable_dist = tmp_path / "editable_dist"
     editable_dist.mkdir()
     environment = dict(
-        os.environ, GIT_DESCRIBE_TAG="0.0.0", PYTHONDONTWRITEBYTECODE="1"
+        os.environ,
+        IONBUS_BUILD_VERSION_IONBUS_UTILS="1.5.0.0",
+        PYTHONDONTWRITEBYTECODE="1",
     )
     build = subprocess.run(
         [
@@ -165,9 +184,12 @@ def test_editable_install_reads_source_guides(built_artifacts, tmp_path):
         bundle.extractall(site_directory)
     environment.pop("PYTHONPATH", None)
     script = (
-        "import site, sys; site.addsitedir(sys.argv[1]); "
+        # Prefer the editable finder over a copy installed in the test runner.
+        "import site, sys; from importlib.machinery import PathFinder; "
+        "site.addsitedir(sys.argv[1]); "
+        "sys.meta_path.remove(PathFinder); sys.meta_path.append(PathFinder); "
         "from ionbus_utils.agent_skill import read_resource; "
-        "import ionbus_utils; "
+        "import ionbus_utils; assert ionbus_utils.__version__ == '1.5.0.0'; "
         "assert sys.argv[2] in ionbus_utils.__file__; "
         "assert 'ionbus_utils' in read_resource('ionbus_utils'); "
         "assert 'logger' in read_resource('ionbus_utils', 'logging.md')"

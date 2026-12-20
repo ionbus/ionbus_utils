@@ -23,6 +23,16 @@ This is designed so that it can be installed as a package via pip, or checked ou
 pip install ionbus-utils
 ```
 
+Prebuilt packages and Git submodules support Python 3.9 and later.
+Install the dependencies in `requirements.txt` for a raw checkout.
+Keep its parent directory on the import path. A fresh checkout reports
+`__version__ = "unknown"` until a build writes `_version.py`.
+
+Source builds and editable installs require Python 3.11 or later.
+[IonBus Build](https://github.com/ionbus/ionbus_build) supplies the
+build version and the version calculations behind the existing Git API.
+See [Releasing IonBus Utils](RELEASING.md) for the maintainer workflow.
+
 ## Agent Skills
 
 Agents using this package can load its installed [API guide](README_AI.md)

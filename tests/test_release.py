@@ -17,7 +17,7 @@ def _run(
     repo: Path, *args: str, prefix: str = ""
 ) -> subprocess.CompletedProcess[str]:
     env = dict(os.environ)
-    env["PYTHONPATH"] = str(ROOT.parent)
+    env.pop("PYTHONPATH", None)
     for key in ("ENV_NAME", "CONDA_PREFIX", "VIRTUAL_ENV"):
         env.pop(key, None)
     if prefix:
@@ -41,11 +41,26 @@ def _run(
 @pytest.fixture
 def repo(tmp_path: Path) -> Path:
     """Copy the scripts, with no user's tags or publishing configuration."""
-    for name in ("release.bat", "release.sh", "tools/release_context.py"):
+    for name in ("release.bat", "release.sh", "pyproject.toml"):
         dest = tmp_path / name
         dest.parent.mkdir(exist_ok=True)
         shutil.copy(ROOT / name, dest)
     subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    subprocess.run(["git", "add", "."], cwd=tmp_path, check=True)
+    subprocess.run(
+        [
+            "git",
+            "-c",
+            "user.name=Test",
+            "-c",
+            "user.email=test@example.invalid",
+            "commit",
+            "-qm",
+            "initial",
+        ],
+        cwd=tmp_path,
+        check=True,
+    )
     return tmp_path
 
 
@@ -68,18 +83,44 @@ def test_failed_tag_lookup(repo: Path) -> None:
     def git(*args: str) -> str:
         return subprocess.check_output(["git", *args], cwd=repo, text=True)
 
-    git("add", ".")
-    git(
-        "-c",
-        "user.name=Tests",
-        "-c",
-        "user.email=test@example.org",
-        "commit",
-        "-qm",
-        "Initial commit",
-    )
     result = _run(repo, "build-pip", "--tag", "--any-branch", prefix=sys.prefix)
     assert result.returncode != 0
-    assert "No previous tag found" in result.stderr
+    assert "First release requires --tag --version" in result.stderr
     assert "not a valid tag name" not in result.stderr
     assert not git("tag")
+
+
+def test_release_preview(repo: Path) -> None:
+    """Preview the Utils wheel without creating a tag."""
+    subprocess.run(["git", "tag", "1.4.0.1"], cwd=repo, check=True)
+    subprocess.run(
+        [
+            "git",
+            "-c",
+            "user.name=Test",
+            "-c",
+            "user.email=test@example.invalid",
+            "commit",
+            "--allow-empty",
+            "-qm",
+            "Switch to shared tooling #minor",
+        ],
+        cwd=repo,
+        check=True,
+    )
+    result = _run(
+        repo,
+        "build-pip",
+        "--tag",
+        "--any-branch",
+        "--dry-run",
+        prefix=sys.prefix,
+    )
+    assert result.returncode == 0, result.stderr
+    assert "IONBUS_BUILD_VERSION_IONBUS_UTILS=1.5.0.0" in result.stdout
+    assert "ionbus_utils-1.5.0.0-py3-none-any.whl" in result.stdout
+    assert (
+        subprocess.check_output(["git", "tag"], cwd=repo, text=True).strip()
+        == "1.4.0.1"
+    )
+    assert not (repo / "dist").exists()

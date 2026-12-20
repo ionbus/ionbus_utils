@@ -1,7 +1,8 @@
 # cSpell: disable
 
 [build-system]
-requires = ["setuptools==71.0.0", "wheel"]
+requires = ["setuptools>=71", "wheel", "ionbus-build>=0.0.1.0,<2"]
+build-backend = "setuptools.build_meta"
 
 [project]
 name = "ionbus-utils"
@@ -17,6 +18,9 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dynamic = ["dependencies", "version"]
+
+[tool.ionbus-build]
+profile = "ionbus"
 
 [tool.setuptools.dynamic]
 dependencies = {file = ["requirements.txt"]}

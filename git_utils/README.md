@@ -93,6 +93,10 @@ remote URL, and recursive submodule status.
 
 ### Tag Management
 
+These functions retain the original Utils behavior. For a package release
+use the [shared release workflow](../RELEASING.md). It has separate
+standard marker rules and leaves Git pushes to the maintainer.
+
 #### `get_latest_tag(repo_dir, num_prev_commits=2, use_log=False)`
 Returns the latest git tag, or `None` if not found.
 
@@ -101,8 +105,13 @@ tag = get_latest_tag(".")  # e.g., "1.2.3"
 ```
 
 #### `auto_generate_tag(repo_dir, num_prev_commits=2)`
-Automatically generates the next version tag based on commit message
-hashtags:
+This read-only function passes the parsed version and commit subject to
+IonBus Build with `LEGACY_POLICY`. It accepts `num_prev_commits` for
+compatibility. Marker matching is case-insensitive and by prefix.
+A trailing PR number such as ` #45` is ignored. Other unknown markers
+raise `RuntimeError`. A fix requires a fourth version component. Conflicting
+increment markers now raise `RuntimeError` instead of an accidental
+`AttributeError`.
 
 | Hashtag | Effect |
 |---------|--------|
@@ -193,7 +202,7 @@ python -m ionbus_utils.git_utils.auto_tag <repo_dir> [options]
 
 1. Calls `auto_generate_tag()` to compute the next version from commit message
 2. Creates an annotated git tag: `git tag -a <version> -m "auto-tag <version>"`
-3. Pushes the tag to remote: `git push --tags`
+3. Pushes **all local tags** with `git push --tags`.
 
 ### Examples
 

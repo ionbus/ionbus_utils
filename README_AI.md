@@ -6,7 +6,12 @@ utilities instead of reimplementing common patterns.
 
 install: `pip install ionbus-utils` or `conda install -c ionbus ionbus-utils`
 
-requires python >= 3.9.
+Use Python 3.9+ for wheels and Git submodules. Builds from source,
+editable installs and releases require Python 3.11+. The repository
+root is the package. Keep that layout and install `requirements.txt`
+for raw submodules. The base `ionbus-build>=0.0.1.0,<2` dependency
+supplies version calculations at runtime. The release extra is for
+maintainers only.
 
 Read this installed guide with `python -m ionbus_utils.agent_skill show ionbus_utils`.
 For skill installation and resource access, see
@@ -322,7 +327,15 @@ tag = auto_generate_tag(".")  # reads commit hashtags to bump version
 verify_ready_to_push(".", verify_not_main=True)  # exits 1 if not clean
 ```
 
-cli: `python -m ionbus_utils.git_utils.auto_tag <repo_dir> [--name-only]`
+Use `auto_generate_tag` for existing callers. It uses IonBus Build's
+legacy policy and preserves the Utils parser and exceptions. The legacy
+CLI runs `git push --tags` unless given `--name-only`.
+
+To preview a package release in this checkout, run
+`./release.sh build --tag --dry-run` or `release.bat build --tag --dry-run`.
+These wrappers use the installed IonBus Build CLI with standard rules.
+Read [RELEASING.md](RELEASING.md) before executing a release. Never
+create a tag, publish or push on a preview request.
 
 commit-message hashtags control version bumps: `#Major`, `#Minor`, `#Inc`
 (default), `#Fix`/`#Bug`, `#RC`, `#Prod`.
@@ -362,10 +375,11 @@ these components use `threading.Lock` and are safe for concurrent use:
 
 ## dependencies
 
-cryptography, duckdb, packaging, pandas (>=1.3), polars, pyarrow, pydantic
-(>=2.7), pyyaml, requests, setuptools, typing-extensions.
+cryptography, duckdb, ionbus-build, packaging, pandas (>=1.3), polars,
+pyarrow, pydantic (>=2.7), pyyaml, requests, setuptools, typing-extensions.
 
 optional: loguru (auto-detected), tabulate (for markdown export).
 
-conditional: `eval-type-backport` (python <3.10),
-`backports.strenum` (python <3.11).
+Python wheels require `eval-type-backport` below 3.10 and
+`backports.strenum` below 3.11. The noarch Conda package includes both
+requirements so the same build works on older runtimes.

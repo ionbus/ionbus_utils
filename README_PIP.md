@@ -10,7 +10,10 @@ pandas operations, subprocess management, and configuration management.
 pip install ionbus-utils
 ```
 
-Or install from source:
+Prebuilt wheels support Python 3.9 and later. Installing IonBus Utils
+also installs the base `ionbus-build` package used by `git_utils`.
+
+For an editable checkout, use Python 3.11 or later.
 
 ```bash
 pip install -e .
