@@ -24,7 +24,9 @@ pip install ionbus-utils
 ```
 
 Prebuilt packages and Git submodules support Python 3.9 and later.
-Install the dependencies in `requirements.txt` for a raw checkout.
+For a raw checkout, install the dependencies listed in `pyproject.toml`
+under `[project].dependencies`. With IonBus Build 1.1+, run
+`ionbus-build dependencies --install` from the checkout.
 Keep its parent directory on the import path. A fresh checkout reports
 `__version__ = "unknown"` until a build writes `_version.py`.
 
@@ -33,11 +35,11 @@ Source builds and editable installs require Python 3.11 or later.
 build version and the version calculations behind the existing Git API.
 See [Releasing IonBus Utils](RELEASING.md) for package-specific checks.
 
-Source builds use IonBus Build 1.0.2.0 or later in the 1.x series.
+Source builds use IonBus Build 1.1.0.0 or later in the 1.x series.
 Edit `[tool.ionbus-build]` in `pyproject.toml` to change which files ship
 in the wheel and source distribution.
 
-For a new release, follow the [IonBus Build release guide](https://github.com/ionbus/ionbus_build#build-and-publish).
+For a new release, follow the [IonBus Build release guide](https://github.com/ionbus/ionbus_build/blob/main/README_RELEASE.md).
 From the repository root on Python 3.11+, preview the release with
 `ionbus-build release all --tag --push --dry-run`. When ready to build,
 publish to Conda and PyPI, and push the release tag, run
@@ -105,7 +107,7 @@ pytest tests/ --cov=ionbus_utils --cov-report=term-missing
 ## Requirements
 
 - Python >= 3.9
-- See `requirements.txt` for dependencies
+- See `pyproject.toml` under `[project].dependencies` for dependencies
 
 ## License
 

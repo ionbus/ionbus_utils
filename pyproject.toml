@@ -1,8 +1,8 @@
 # cSpell: disable
 
 [build-system]
-requires = ["setuptools>=84", "wheel", "ionbus-build>=1.0.2.0,<2"]
-build-backend = "setuptools.build_meta"
+requires = ["setuptools>=84", "wheel", "ionbus-build>=1.1.0.0,<2"]
+build-backend = "ionbus_build.backend"
 
 [project]
 name = "ionbus-utils"
@@ -12,12 +12,31 @@ authors = [
 description = "Package of useful python utilities"
 readme = "README_PIP.md"
 requires-python = ">=3.9"
+license = "MIT"
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
 ]
-dynamic = ["dependencies", "version"]
+dynamic = ["version"]
+dependencies = [
+    "cryptography>=44.0",
+    "duckdb>=0.10",
+    "ionbus-build>=0.0.1.0,<2",
+    "packaging>=23.1",
+    "pandas>=1.3",
+    "polars",
+    "pyarrow>=16.0.1",
+    "pydantic>=2.7.2",
+    "PyYAML>=6.0.1",
+    "requests~=2.31",
+    "setuptools",
+    "typing-extensions>=4.7.1",
+    "eval-type-backport; python_version < \"3.10\"",
+    "backports.strenum>=0.4.1; python_version < \"3.11\"",
+]
+
+[project.urls]
+Repository = "https://github.com/ionbus/ionbus_utils"
 
 [tool.ionbus-build]
 conda_channels = ["conda-forge", "ionbus"]
@@ -36,8 +55,15 @@ include_files = [
     "time_utils.md",
 ]
 
-[tool.setuptools.dynamic]
-dependencies = {file = ["requirements.txt"]}
+[tool.ionbus-build.conda]
+check_version = true
+summary = "Python utilities for logging, crypto, file ops, and more"
+description = """
+A collection of Python utilities for common development tasks including
+logging, cryptography, file operations, date/time handling, caching,
+pandas operations, subprocess management, and configuration management.
+"""
+test_imports = ["ionbus_utils", "ionbus_utils.git_utils"]
 
 [tool.pylint.main]
 

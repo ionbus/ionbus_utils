@@ -55,7 +55,7 @@ Full [documentation on github](https://github.com/ionbus/ionbus_utils/tree/main?
 ## Requirements
 
 - Python >= 3.9
-- See `requirements.txt` for dependencies
+- See `pyproject.toml` under `[project].dependencies` for dependencies
 
 ## License
 

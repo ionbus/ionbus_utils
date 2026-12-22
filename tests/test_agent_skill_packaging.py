@@ -54,7 +54,7 @@ def built_artifacts(
         PYTHONDONTWRITEBYTECODE="1",
     )
     build = subprocess.run(
-        [sys.executable, "-B", "setup.py", "sdist", "bdist_wheel"],
+        [sys.executable, "-B", "-m", "build", "--no-isolation"],
         cwd=checkout,
         env=environment,
         capture_output=True,
@@ -112,7 +112,8 @@ def test_wheel_and_sdist_package_guides_without_graph_outputs(
         source_names = {
             "/".join(name.split("/")[1:]) for name in bundle.getnames()
         }
-    assert {"requirements.txt", "_version.py"} <= source_names
+    assert {"pyproject.toml", "_version.py"} <= source_names
+    assert "requirements.txt" not in source_names
     for resource in resources:
         assert resource in source_names
     assert "MANIFEST.in" not in source_names
@@ -167,7 +168,7 @@ def test_editable_install_reads_source_guides(
             "-B",
             "-c",
             (
-                "import sys; from setuptools.build_meta import build_editable; "
+                "import sys; from ionbus_build.backend import build_editable; "
                 "build_editable(sys.argv[1])"
             ),
             str(editable_dist),

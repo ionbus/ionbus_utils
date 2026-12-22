@@ -126,21 +126,15 @@
     "semantic_hash": ""
   },
   "pyproject.toml": {
-    "mtime": 1797967868.177755,
-    "seen": 1797967905.43767,
-    "ast_hash": "17084f2ff9c363f1f3f331e8d3b28c4d",
+    "mtime": 1797977715.7570531,
+    "seen": 1797977716.496798,
+    "ast_hash": "1727c3e96005ab62ae85e157ef97ee7b",
     "semantic_hash": ""
   },
   "regex_utils.py": {
     "mtime": 1797118595.7094634,
     "seen": 1797799462.652181,
     "ast_hash": "8b22588b2ac1a399398821a2bc3c3ee2",
-    "semantic_hash": ""
-  },
-  "setup.py": {
-    "mtime": 1797967868.1775656,
-    "seen": 1797967905.437682,
-    "ast_hash": "9303f38a0b389aacf9b692c4b21cd814",
     "semantic_hash": ""
   },
   "subprocess_utils.py": {
@@ -293,12 +287,6 @@
     "ast_hash": "ec89670c84b76b4210115feea6527849",
     "semantic_hash": ""
   },
-  "conda-recipe/meta.yaml": {
-    "mtime": 1779645816.0,
-    "seen": 1790528658.22852,
-    "ast_hash": "",
-    "semantic_hash": ""
-  },
   "file_utils.md": {
     "mtime": 1797118595.7028308,
     "seen": 1797799462.652199,
@@ -354,9 +342,9 @@
     "semantic_hash": "d108644003b3c90b627147bb128c23bb"
   },
   "tests/test_agent_skill_packaging.py": {
-    "mtime": 1797967904.7476935,
-    "seen": 1797967905.437734,
-    "ast_hash": "0341ec2e4b2aee7647479a7830d42a91",
+    "mtime": 1797977715.7584028,
+    "seen": 1797977716.4968011,
+    "ast_hash": "e42e42b552e515c3c98ddd8350e2ce7e",
     "semantic_hash": ""
   },
   "AGENTS.md": {
@@ -378,9 +366,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797967868.178028,
-    "seen": 1797967905.4380732,
-    "ast_hash": "7ecb986cb6a11c26a7671eb395b445d4",
+    "mtime": 1797977715.757504,
+    "seen": 1797977716.4968178,
+    "ast_hash": "bc0a5272c57d5e3bb3e9067943d0d6a9",
     "semantic_hash": ""
   },
   "README_AGENT_SKILLS.md": {
@@ -390,15 +378,15 @@
     "semantic_hash": "76ee56a2dbf08447032985c5515e1ab0"
   },
   "README_AI.md": {
-    "mtime": 1797967868.178842,
-    "seen": 1797967905.438085,
-    "ast_hash": "14898839ae98f28cf32c8438e0c5e97b",
+    "mtime": 1797977715.757298,
+    "seen": 1797977716.496819,
+    "ast_hash": "949c085e8ee9f27bd94dc2dd4ba40e98",
     "semantic_hash": ""
   },
   "README_PIP.md": {
-    "mtime": 1797799460.9799857,
-    "seen": 1797799462.6521978,
-    "ast_hash": "5df4c9b75b01f6595b1d309a4689c1f4",
+    "mtime": 1797971811.2003899,
+    "seen": 1797977716.49682,
+    "ast_hash": "985216fa25aa19993b1798a2be9d1388",
     "semantic_hash": ""
   },
   "crypto_utils/README.md": {
@@ -438,15 +426,9 @@
     "semantic_hash": ""
   },
   "RELEASING.md": {
-    "mtime": 1797967904.747312,
-    "seen": 1797967905.438097,
-    "ast_hash": "e4f0ace35be5292f90ef256206bc70c4",
-    "semantic_hash": ""
-  },
-  "requirements.txt": {
-    "mtime": 1797799460.9809012,
-    "seen": 1797799462.652201,
-    "ast_hash": "0c1a9dfd36d553d3427711c19fe14483",
+    "mtime": 1797977715.756743,
+    "seen": 1797977716.49682,
+    "ast_hash": "cc1b1c89312801af511f5c6c8bebd28d",
     "semantic_hash": ""
   }
 }

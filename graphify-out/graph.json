@@ -788,8 +788,8 @@
       "source_location": "L373"
     },
     {
-      "id": "tests_test_general_testfilterstringrepofdict",
-      "label": "TestFilterStringRepOfDict",
+      "id": "tests_test_general_testdecompressanddecodefrombase64",
+      "label": "TestDecompressAndDecodeFromBase64",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
@@ -797,11 +797,11 @@
       "community_name": "test_general.py",
       "file_type": "code",
       "metadata": {
-        "type_path": "TestFilterStringRepOfDict"
+        "type_path": "TestDecompressAndDecodeFromBase64"
       },
-      "norm_label": "testfilterstringrepofdict",
+      "norm_label": "testdecompressanddecodefrombase64",
       "source_file": "tests/test_general.py",
-      "source_location": "L306"
+      "source_location": "L388"
     },
     {
       "id": "tests_test_general_testloadjson",
@@ -1413,38 +1413,6 @@
       "source_location": "L51"
     },
     {
-      "id": "tests_test_yaml_utils_testfromyamlfile",
-      "label": "TestFromYamlFile",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "code",
-      "metadata": {
-        "type_path": "TestFromYamlFile"
-      },
-      "norm_label": "testfromyamlfile",
-      "source_file": "tests/test_yaml_utils.py",
-      "source_location": "L106"
-    },
-    {
-      "id": "tests_test_yaml_utils_testreadyamlfile",
-      "label": "TestReadYamlFile",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "code",
-      "metadata": {
-        "type_path": "TestReadYamlFile"
-      },
-      "norm_label": "testreadyamlfile",
-      "source_file": "tests/test_yaml_utils.py",
-      "source_location": "L302"
-    },
-    {
       "id": "tests_test_general_testlisttocommastring",
       "label": "TestListToCommaString",
       "_callable": true,
@@ -1459,6 +1427,22 @@
       "norm_label": "testlisttocommastring",
       "source_file": "tests/test_general.py",
       "source_location": "L221"
+    },
+    {
+      "id": "tests_test_general_testfilterstringrepofdict",
+      "label": "TestFilterStringRepOfDict",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "TestFilterStringRepOfDict",
+      "file_type": "code",
+      "metadata": {
+        "type_path": "TestFilterStringRepOfDict"
+      },
+      "norm_label": "testfilterstringrepofdict",
+      "source_file": "tests/test_general.py",
+      "source_location": "L306"
     },
     {
       "id": "tests_test_general_testmultilinecommajoin",
@@ -1717,20 +1701,36 @@
       "source_location": "L82"
     },
     {
-      "id": "tests_test_general_testdecompressanddecodefrombase64",
-      "label": "TestDecompressAndDecodeFromBase64",
+      "id": "tests_test_yaml_utils_testfromyamlfile",
+      "label": "TestFromYamlFile",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 96,
-      "community_name": "TestDecompressAndDecodeFromBase64",
+      "community_name": "TestFromYamlFile",
       "file_type": "code",
       "metadata": {
-        "type_path": "TestDecompressAndDecodeFromBase64"
+        "type_path": "TestFromYamlFile"
       },
-      "norm_label": "testdecompressanddecodefrombase64",
-      "source_file": "tests/test_general.py",
-      "source_location": "L388"
+      "norm_label": "testfromyamlfile",
+      "source_file": "tests/test_yaml_utils.py",
+      "source_location": "L106"
+    },
+    {
+      "id": "tests_test_yaml_utils_testreadyamlfile",
+      "label": "TestReadYamlFile",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 98,
+      "community_name": "TestReadYamlFile",
+      "file_type": "code",
+      "metadata": {
+        "type_path": "TestReadYamlFile"
+      },
+      "norm_label": "testreadyamlfile",
+      "source_file": "tests/test_yaml_utils.py",
+      "source_location": "L302"
     },
     {
       "id": "tests_test_file_utils_testgzipfile",
@@ -1847,8 +1847,8 @@
       "_origin": "ast",
       "_py_fixture": "Path",
       "_py_return_type": "Path",
-      "community": 59,
-      "community_name": "shutil",
+      "community": 37,
+      "community_name": "test_release.py",
       "file_type": "code",
       "norm_label": "repo()",
       "source_file": "tests/test_release.py",
@@ -1881,19 +1881,6 @@
       "source_location": "L70"
     },
     {
-      "id": "general_string_to_enum_value",
-      "label": "string_to_enum_value()",
-      "_callable": true,
-      "_origin": "ast",
-      "_py_return_type": "Any",
-      "community": 124,
-      "community_name": "sys",
-      "file_type": "code",
-      "norm_label": "string_to_enum_value()",
-      "source_file": "general.py",
-      "source_location": "L433"
-    },
-    {
       "id": "general_classes_dictclass_getattr",
       "label": ".__getattr__()",
       "_callable": true,
@@ -1905,6 +1892,45 @@
       "norm_label": ".__getattr__()",
       "source_file": "general_classes.py",
       "source_location": "L22"
+    },
+    {
+      "id": "general_load_json",
+      "label": "load_json()",
+      "_callable": true,
+      "_origin": "ast",
+      "_py_return_type": "Any",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "load_json()",
+      "source_file": "general.py",
+      "source_location": "L59"
+    },
+    {
+      "id": "general_load_json_string",
+      "label": "load_json_string()",
+      "_callable": true,
+      "_origin": "ast",
+      "_py_return_type": "Any",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "load_json_string()",
+      "source_file": "general.py",
+      "source_location": "L72"
+    },
+    {
+      "id": "general_string_to_enum_value",
+      "label": "string_to_enum_value()",
+      "_callable": true,
+      "_origin": "ast",
+      "_py_return_type": "Any",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "string_to_enum_value()",
+      "source_file": "general.py",
+      "source_location": "L433"
     },
     {
       "id": "pandas_utils_get_first_value",
@@ -1931,32 +1957,6 @@
       "norm_label": ".__call__()",
       "source_file": "enumerate.py",
       "source_location": "L130"
-    },
-    {
-      "id": "general_load_json",
-      "label": "load_json()",
-      "_callable": true,
-      "_origin": "ast",
-      "_py_return_type": "Any",
-      "community": 78,
-      "community_name": "json",
-      "file_type": "code",
-      "norm_label": "load_json()",
-      "source_file": "general.py",
-      "source_location": "L59"
-    },
-    {
-      "id": "general_load_json_string",
-      "label": "load_json_string()",
-      "_callable": true,
-      "_origin": "ast",
-      "_py_return_type": "Any",
-      "community": 78,
-      "community_name": "json",
-      "file_type": "code",
-      "norm_label": "load_json_string()",
-      "source_file": "general.py",
-      "source_location": "L72"
     },
     {
       "id": "cache_utils_inmemorycache_assume_locked_get",
@@ -2024,26 +2024,13 @@
       "source_location": "L448"
     },
     {
-      "id": "git_utils_deploy_deploy_arg_parser",
-      "label": "deploy_arg_parser()",
-      "_callable": true,
-      "_origin": "ast",
-      "_py_return_type": "ArgumentParser",
-      "community": 33,
-      "community_name": "deploy.py",
-      "file_type": "code",
-      "norm_label": "deploy_arg_parser()",
-      "source_file": "git_utils/deploy.py",
-      "source_location": "L42"
-    },
-    {
       "id": "crypto_utils_auth_utils_setup_args",
       "label": "setup_args()",
       "_callable": true,
       "_origin": "ast",
       "_py_return_type": "ArgumentParser",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community": 20,
+      "community_name": "argparse",
       "file_type": "code",
       "norm_label": "setup_args()",
       "source_file": "crypto_utils/auth_utils.py",
@@ -2055,12 +2042,25 @@
       "_callable": true,
       "_origin": "ast",
       "_py_return_type": "ArgumentParser",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community": 20,
+      "community_name": "argparse",
       "file_type": "code",
       "norm_label": "setup_args()",
       "source_file": "git_utils/auto_tag.py",
       "source_location": "L45"
+    },
+    {
+      "id": "git_utils_deploy_deploy_arg_parser",
+      "label": "deploy_arg_parser()",
+      "_callable": true,
+      "_origin": "ast",
+      "_py_return_type": "ArgumentParser",
+      "community": 33,
+      "community_name": "deploy.py",
+      "file_type": "code",
+      "norm_label": "deploy_arg_parser()",
+      "source_file": "git_utils/deploy.py",
+      "source_location": "L42"
     },
     {
       "id": "git_utils_base_git_get_git_command_output",
@@ -2081,8 +2081,8 @@
       "_callable": true,
       "_origin": "ast",
       "_py_return_type": "CompletedProcess",
-      "community": 57,
-      "community_name": "subprocess_utils.py",
+      "community": 52,
+      "community_name": "popen",
       "file_type": "code",
       "norm_label": "get_command_output()",
       "source_file": "subprocess_utils.py",
@@ -2329,7 +2329,7 @@
       "_origin": "ast",
       "_py_return_type": "T",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "code",
       "norm_label": "get_auth_credentials_pdyaml()",
       "source_file": "crypto_utils/auth_utils.py",
@@ -2420,42 +2420,6 @@
       "norm_label": "helper()",
       "source_file": "tests/test_exceptions.py",
       "source_location": "L106"
-    },
-    {
-      "id": "general_comma_join_list",
-      "label": "comma_join_list()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 103,
-      "community_name": "Any",
-      "file_type": "code",
-      "norm_label": "comma_join_list()",
-      "source_file": "general.py",
-      "source_location": "L185"
-    },
-    {
-      "id": "general_is_non_string_sequence",
-      "label": "is_non_string_sequence()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 103,
-      "community_name": "Any",
-      "file_type": "code",
-      "norm_label": "is_non_string_sequence()",
-      "source_file": "general.py",
-      "source_location": "L122"
-    },
-    {
-      "id": "general_to_single_list",
-      "label": "to_single_list()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 103,
-      "community_name": "Any",
-      "file_type": "code",
-      "norm_label": "to_single_list()",
-      "source_file": "general.py",
-      "source_location": "L133"
     },
     {
       "id": "tests_test_crypto_utils_testgetcryptokeysdict_test_handles_whitespace",
@@ -2650,66 +2614,6 @@
       "source_location": "L299"
     },
     {
-      "id": "crypto_utils_auth_utils_create_auth_file",
-      "label": "create_auth_file()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "code",
-      "norm_label": "create_auth_file()",
-      "source_file": "crypto_utils/auth_utils.py",
-      "source_location": "L162"
-    },
-    {
-      "id": "crypto_utils_auth_utils_update_auth_file",
-      "label": "update_auth_file()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "code",
-      "norm_label": "update_auth_file()",
-      "source_file": "crypto_utils/auth_utils.py",
-      "source_location": "L191"
-    },
-    {
-      "id": "crypto_utils_auth_utils_update_auth_from_command_line",
-      "label": "update_auth_from_command_line()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "code",
-      "norm_label": "update_auth_from_command_line()",
-      "source_file": "crypto_utils/auth_utils.py",
-      "source_location": "L255"
-    },
-    {
-      "id": "exceptions_exception_to_string",
-      "label": "exception_to_string()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "code",
-      "norm_label": "exception_to_string()",
-      "source_file": "exceptions.py",
-      "source_location": "L11"
-    },
-    {
-      "id": "exceptions_log_exception",
-      "label": "log_exception()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "code",
-      "norm_label": "log_exception()",
-      "source_file": "exceptions.py",
-      "source_location": "L18"
-    },
-    {
       "id": "file_utils_file_modify_time",
       "label": "file_modify_time()",
       "_callable": true,
@@ -2782,6 +2686,18 @@
       "source_location": "L84"
     },
     {
+      "id": "file_utils_move_single_file",
+      "label": "move_single_file()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "os",
+      "file_type": "code",
+      "norm_label": "move_single_file()",
+      "source_file": "file_utils.py",
+      "source_location": "L74"
+    },
+    {
       "id": "file_utils_touch_file",
       "label": "touch_file()",
       "_callable": true,
@@ -2794,28 +2710,16 @@
       "source_location": "L24"
     },
     {
-      "id": "general_get_value_hash",
-      "label": "get_value_hash()",
+      "id": "general_temporarily_change_dir",
+      "label": "temporarily_change_dir()",
       "_callable": true,
       "_origin": "ast",
       "community": 11,
       "community_name": "os",
       "file_type": "code",
-      "norm_label": "get_value_hash()",
+      "norm_label": "temporarily_change_dir()",
       "source_file": "general.py",
-      "source_location": "L355"
-    },
-    {
-      "id": "group_utils_get_user_name",
-      "label": "get_user_name()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "code",
-      "norm_label": "get_user_name()",
-      "source_file": "group_utils.py",
-      "source_location": "L18"
+      "source_location": "L386"
     },
     {
       "id": "tests_test_file_utils_testgetmodulename_test_returns_parent_dir_name",
@@ -2912,42 +2816,6 @@
       "norm_label": ".test_returns_path_object()",
       "source_file": "tests/test_file_utils.py",
       "source_location": "L83"
-    },
-    {
-      "id": "general_compress_and_encode_as_base64",
-      "label": "compress_and_encode_as_base64()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 114,
-      "community_name": "gzip",
-      "file_type": "code",
-      "norm_label": "compress_and_encode_as_base64()",
-      "source_file": "general.py",
-      "source_location": "L402"
-    },
-    {
-      "id": "general_decompress_and_decode_from_base64",
-      "label": "decompress_and_decode_from_base64()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 114,
-      "community_name": "gzip",
-      "file_type": "code",
-      "norm_label": "decompress_and_decode_from_base64()",
-      "source_file": "general.py",
-      "source_location": "L417"
-    },
-    {
-      "id": "general_open_using",
-      "label": "open_using()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 114,
-      "community_name": "gzip",
-      "file_type": "code",
-      "norm_label": "open_using()",
-      "source_file": "general.py",
-      "source_location": "L326"
     },
     {
       "id": "tests_test_crypto_utils_testgeneratekey_test_creates_new_key",
@@ -3070,54 +2938,6 @@
       "source_location": "L77"
     },
     {
-      "id": "tests_test_subprocess_utils_test_subprocess_popen_object",
-      "label": "test_subprocess_popen_object()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "test_subprocess_utils.py",
-      "file_type": "code",
-      "norm_label": "test_subprocess_popen_object()",
-      "source_file": "tests/test_subprocess_utils.py",
-      "source_location": "L83"
-    },
-    {
-      "id": "tests_test_subprocess_utils_test_subprocess_popen_object_communicate",
-      "label": "communicate()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "test_subprocess_utils.py",
-      "file_type": "code",
-      "norm_label": "communicate()",
-      "source_file": "tests/test_subprocess_utils.py",
-      "source_location": "L91"
-    },
-    {
-      "id": "tests_test_subprocess_utils_test_subprocess_popen_object_init",
-      "label": "__init__()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "test_subprocess_utils.py",
-      "file_type": "code",
-      "norm_label": "__init__()",
-      "source_file": "tests/test_subprocess_utils.py",
-      "source_location": "L87"
-    },
-    {
-      "id": "tests_test_subprocess_utils_test_subprocess_popen_object_poll",
-      "label": "poll()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "test_subprocess_utils.py",
-      "file_type": "code",
-      "norm_label": "poll()",
-      "source_file": "tests/test_subprocess_utils.py",
-      "source_location": "L97"
-    },
-    {
       "id": "tests_test_crypto_utils_testupdateauthfile_test_preserves_other_fields",
       "label": ".test_preserves_other_fields()",
       "_callable": true,
@@ -3200,30 +3020,6 @@
       "norm_label": ".test_with_prefix()",
       "source_file": "tests/test_general.py",
       "source_location": "L449"
-    },
-    {
-      "id": "general_get_https_cert_filename",
-      "label": "get_https_cert_filename()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 125,
-      "community_name": "get_https_cert_filename",
-      "file_type": "code",
-      "norm_label": "get_https_cert_filename()",
-      "source_file": "general.py",
-      "source_location": "L533"
-    },
-    {
-      "id": "general_setup_requests_ca_bundle",
-      "label": "setup_requests_ca_bundle()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 125,
-      "community_name": "get_https_cert_filename",
-      "file_type": "code",
-      "norm_label": "setup_requests_ca_bundle()",
-      "source_file": "general.py",
-      "source_location": "L517"
     },
     {
       "id": "tests_test_cache_utils_test_cache_filename_defaults",
@@ -3344,30 +3140,6 @@
       "norm_label": "now()",
       "source_file": "tests/test_cache_utils.py",
       "source_location": "L85"
-    },
-    {
-      "id": "general_dict_to_namedtuple",
-      "label": "dict_to_namedtuple()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 128,
-      "community_name": "dict_to_namedtuple",
-      "file_type": "code",
-      "norm_label": "dict_to_namedtuple()",
-      "source_file": "general.py",
-      "source_location": "L292"
-    },
-    {
-      "id": "general_package_version_tuple",
-      "label": "package_version_tuple()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "package_version_tuple",
-      "file_type": "code",
-      "norm_label": "package_version_tuple()",
-      "source_file": "general.py",
-      "source_location": "L159"
     },
     {
       "id": "agent_skill_apply_installation",
@@ -3524,18 +3296,6 @@
       "norm_label": "write_atomic()",
       "source_file": "agent_skill.py",
       "source_location": "L191"
-    },
-    {
-      "id": "general_recursively_uppercase_dict_keys",
-      "label": "recursively_uppercase_dict_keys()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 133,
-      "community_name": "recursively_uppercase_dict_keys",
-      "file_type": "code",
-      "norm_label": "recursively_uppercase_dict_keys()",
-      "source_file": "general.py",
-      "source_location": "L302"
     },
     {
       "id": "tests_test_agent_skill_package_factory_create",
@@ -3970,18 +3730,6 @@
       "source_location": "L20"
     },
     {
-      "id": "git_utils_auto_tag_main",
-      "label": "main()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "pathlib",
-      "file_type": "code",
-      "norm_label": "main()",
-      "source_file": "git_utils/auto_tag.py",
-      "source_location": "L24"
-    },
-    {
       "id": "tests_test_base_utils_testinttobase_test_base10",
       "label": ".test_base10()",
       "_callable": true,
@@ -4112,54 +3860,6 @@
       "norm_label": ".test_zero()",
       "source_file": "tests/test_base_utils.py",
       "source_location": "L97"
-    },
-    {
-      "id": "yaml_utils_pdyaml_pdyaml_call_children_tree_init",
-      "label": ".call_children_tree_init()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "PDYaml",
-      "file_type": "code",
-      "norm_label": ".call_children_tree_init()",
-      "source_file": "yaml_utils/pdyaml.py",
-      "source_location": "L188"
-    },
-    {
-      "id": "yaml_utils_pdyaml_pdyaml_initialize_tree",
-      "label": ".initialize_tree()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "PDYaml",
-      "file_type": "code",
-      "norm_label": ".initialize_tree()",
-      "source_file": "yaml_utils/pdyaml.py",
-      "source_location": "L260"
-    },
-    {
-      "id": "yaml_utils_pdyaml_pdyaml_run_tree_init",
-      "label": "._run_tree_init()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "PDYaml",
-      "file_type": "code",
-      "norm_label": "._run_tree_init()",
-      "source_file": "yaml_utils/pdyaml.py",
-      "source_location": "L248"
-    },
-    {
-      "id": "yaml_utils_pdyaml_pdyaml_tree_init",
-      "label": ".tree_init()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "PDYaml",
-      "file_type": "code",
-      "norm_label": ".tree_init()",
-      "source_file": "yaml_utils/pdyaml.py",
-      "source_location": "L231"
     },
     {
       "id": "git_utils_base_git_all_submodule_status",
@@ -4438,100 +4138,16 @@
       "source_location": "L378"
     },
     {
-      "id": "tests_test_time_utils_test_datetime_from_date_and_time",
-      "label": "test_datetime_from_date_and_time()",
+      "id": "git_utils_auto_tag_main",
+      "label": "main()",
       "_callable": true,
       "_origin": "ast",
       "community": 20,
-      "community_name": "test_time_utils.py",
+      "community_name": "argparse",
       "file_type": "code",
-      "norm_label": "test_datetime_from_date_and_time()",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L32"
-    },
-    {
-      "id": "tests_test_time_utils_test_datetime_from_time_and_date_start_time_rolls_forward",
-      "label": "test_datetime_from_time_and_date_start_time_rolls_forward()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "code",
-      "norm_label": "test_datetime_from_time_and_date_start_time_rolls_forward()",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L39"
-    },
-    {
-      "id": "tests_test_time_utils_test_ensure_time_invalid_string_raises",
-      "label": "test_ensure_time_invalid_string_raises()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "code",
-      "norm_label": "test_ensure_time_invalid_string_raises()",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L50"
-    },
-    {
-      "id": "tests_test_time_utils_test_ensure_time_parses_string_and_int",
-      "label": "test_ensure_time_parses_string_and_int()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "code",
-      "norm_label": "test_ensure_time_parses_string_and_int()",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L18"
-    },
-    {
-      "id": "tests_test_time_utils_test_ensure_time_with_timedelta_unit",
-      "label": "test_ensure_time_with_timedelta_unit()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "code",
-      "norm_label": "test_ensure_time_with_timedelta_unit()",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L26"
-    },
-    {
-      "id": "tests_test_time_utils_test_ensure_timezone_or_none_handles_known_codes",
-      "label": "test_ensure_timezone_or_none_handles_known_codes()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "code",
-      "norm_label": "test_ensure_timezone_or_none_handles_known_codes()",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L62"
-    },
-    {
-      "id": "tests_test_time_utils_test_ensure_timezone_unknown_raises",
-      "label": "test_ensure_timezone_unknown_raises()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "code",
-      "norm_label": "test_ensure_timezone_unknown_raises()",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L56"
-    },
-    {
-      "id": "tests_test_time_utils_test_time_priority_queue",
-      "label": "test_time_priority_queue()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "code",
-      "norm_label": "test_time_priority_queue()",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L68"
+      "norm_label": "main()",
+      "source_file": "git_utils/auto_tag.py",
+      "source_location": "L24"
     },
     {
       "id": "tests_test_logging_utils_testlogif_test_log_critical_if",
@@ -5098,6 +4714,30 @@
       "source_location": "L51"
     },
     {
+      "id": "exceptions_exception_to_string",
+      "label": "exception_to_string()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "file_type": "code",
+      "norm_label": "exception_to_string()",
+      "source_file": "exceptions.py",
+      "source_location": "L11"
+    },
+    {
+      "id": "exceptions_log_exception",
+      "label": "log_exception()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "file_type": "code",
+      "norm_label": "log_exception()",
+      "source_file": "exceptions.py",
+      "source_location": "L18"
+    },
+    {
       "id": "group_utils_get_group_members",
       "label": "get_group_members()",
       "_callable": true,
@@ -5132,6 +4772,18 @@
       "norm_label": "_get_uid_for_username_linux_only()",
       "source_file": "group_utils.py",
       "source_location": "L74"
+    },
+    {
+      "id": "group_utils_get_user_name",
+      "label": "get_user_name()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "file_type": "code",
+      "norm_label": "get_user_name()",
+      "source_file": "group_utils.py",
+      "source_location": "L18"
     },
     {
       "id": "tests_test_file_utils_testgetfilehash_test_as_base36",
@@ -5602,6 +5254,18 @@
       "source_location": "L152"
     },
     {
+      "id": "general_comma_join_list",
+      "label": "comma_join_list()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "comma_join_list()",
+      "source_file": "general.py",
+      "source_location": "L185"
+    },
+    {
       "id": "general_convert_string_to_float",
       "label": "convert_string_to_float()",
       "_callable": true,
@@ -5612,6 +5276,30 @@
       "norm_label": "convert_string_to_float()",
       "source_file": "general.py",
       "source_location": "L97"
+    },
+    {
+      "id": "general_dict_to_namedtuple",
+      "label": "dict_to_namedtuple()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "dict_to_namedtuple()",
+      "source_file": "general.py",
+      "source_location": "L292"
+    },
+    {
+      "id": "general_get_https_cert_filename",
+      "label": "get_https_cert_filename()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "get_https_cert_filename()",
+      "source_file": "general.py",
+      "source_location": "L533"
     },
     {
       "id": "general_get_user_email",
@@ -5626,6 +5314,30 @@
       "source_location": "L319"
     },
     {
+      "id": "general_get_value_hash",
+      "label": "get_value_hash()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "get_value_hash()",
+      "source_file": "general.py",
+      "source_location": "L355"
+    },
+    {
+      "id": "general_is_non_string_sequence",
+      "label": "is_non_string_sequence()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "is_non_string_sequence()",
+      "source_file": "general.py",
+      "source_location": "L122"
+    },
+    {
       "id": "general_list_to_comma_string",
       "label": "list_to_comma_string()",
       "_callable": true,
@@ -5636,6 +5348,18 @@
       "norm_label": "list_to_comma_string()",
       "source_file": "general.py",
       "source_location": "L166"
+    },
+    {
+      "id": "general_load_class_from_file",
+      "label": "load_class_from_file()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "load_class_from_file()",
+      "source_file": "general.py",
+      "source_location": "L546"
     },
     {
       "id": "general_multiline_comma_join",
@@ -5650,16 +5374,76 @@
       "source_location": "L175"
     },
     {
-      "id": "general_temporarily_change_dir",
-      "label": "temporarily_change_dir()",
+      "id": "general_open_using",
+      "label": "open_using()",
       "_callable": true,
       "_origin": "ast",
       "community": 30,
       "community_name": "general.py",
       "file_type": "code",
-      "norm_label": "temporarily_change_dir()",
+      "norm_label": "open_using()",
       "source_file": "general.py",
-      "source_location": "L386"
+      "source_location": "L326"
+    },
+    {
+      "id": "general_package_version_tuple",
+      "label": "package_version_tuple()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "package_version_tuple()",
+      "source_file": "general.py",
+      "source_location": "L159"
+    },
+    {
+      "id": "general_recursively_uppercase_dict_keys",
+      "label": "recursively_uppercase_dict_keys()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "recursively_uppercase_dict_keys()",
+      "source_file": "general.py",
+      "source_location": "L302"
+    },
+    {
+      "id": "general_remove_comments",
+      "label": "remove_comments()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "remove_comments()",
+      "source_file": "general.py",
+      "source_location": "L83"
+    },
+    {
+      "id": "general_remove_comments_replacer",
+      "label": "replacer()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "replacer()",
+      "source_file": "general.py",
+      "source_location": "L86"
+    },
+    {
+      "id": "general_setup_requests_ca_bundle",
+      "label": "setup_requests_ca_bundle()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "setup_requests_ca_bundle()",
+      "source_file": "general.py",
+      "source_location": "L517"
     },
     {
       "id": "general_timestamped_id",
@@ -5684,6 +5468,18 @@
       "norm_label": "timestamped_unique_id()",
       "source_file": "general.py",
       "source_location": "L459"
+    },
+    {
+      "id": "general_to_single_list",
+      "label": "to_single_list()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "to_single_list()",
+      "source_file": "general.py",
+      "source_location": "L133"
     },
     {
       "id": "tests_test_general_testconvertstringtofloat_test_converts_simple_number",
@@ -6430,16 +6226,16 @@
       "source_location": "L376"
     },
     {
-      "id": "tests_test_general_testfilterstringrepofdict_test_filters_dict_keys",
-      "label": ".test_filters_dict_keys()",
+      "id": "tests_test_general_testdecompressanddecodefrombase64_test_round_trip",
+      "label": ".test_round_trip()",
       "_callable": true,
       "_origin": "ast",
       "community": 38,
       "community_name": "test_general.py",
       "file_type": "code",
-      "norm_label": ".test_filters_dict_keys()",
+      "norm_label": ".test_round_trip()",
       "source_file": "tests/test_general.py",
-      "source_location": "L309"
+      "source_location": "L391"
     },
     {
       "id": "tests_test_general_testloadjson_test_loads_json_file",
@@ -7135,7 +6931,7 @@
       "file_type": "code",
       "norm_label": "test_editable_install_reads_source_guides()",
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L152"
+      "source_location": "L153"
     },
     {
       "id": "tests_test_agent_skill_packaging_test_guide_and_linked_resource_readable_from_wheel",
@@ -7147,7 +6943,7 @@
       "file_type": "code",
       "norm_label": "test_guide_and_linked_resource_readable_from_wheel()",
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L124"
+      "source_location": "L125"
     },
     {
       "id": "tests_test_agent_skill_packaging_test_wheel_and_sdist_package_guides_without_graph_outputs",
@@ -7618,6 +7414,102 @@
       "source_location": "L69"
     },
     {
+      "id": "tests_test_time_utils_test_datetime_from_date_and_time",
+      "label": "test_datetime_from_date_and_time()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "code",
+      "norm_label": "test_datetime_from_date_and_time()",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L32"
+    },
+    {
+      "id": "tests_test_time_utils_test_datetime_from_time_and_date_start_time_rolls_forward",
+      "label": "test_datetime_from_time_and_date_start_time_rolls_forward()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "code",
+      "norm_label": "test_datetime_from_time_and_date_start_time_rolls_forward()",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L39"
+    },
+    {
+      "id": "tests_test_time_utils_test_ensure_time_invalid_string_raises",
+      "label": "test_ensure_time_invalid_string_raises()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "code",
+      "norm_label": "test_ensure_time_invalid_string_raises()",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L50"
+    },
+    {
+      "id": "tests_test_time_utils_test_ensure_time_parses_string_and_int",
+      "label": "test_ensure_time_parses_string_and_int()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "code",
+      "norm_label": "test_ensure_time_parses_string_and_int()",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L18"
+    },
+    {
+      "id": "tests_test_time_utils_test_ensure_time_with_timedelta_unit",
+      "label": "test_ensure_time_with_timedelta_unit()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "code",
+      "norm_label": "test_ensure_time_with_timedelta_unit()",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L26"
+    },
+    {
+      "id": "tests_test_time_utils_test_ensure_timezone_or_none_handles_known_codes",
+      "label": "test_ensure_timezone_or_none_handles_known_codes()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "code",
+      "norm_label": "test_ensure_timezone_or_none_handles_known_codes()",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L62"
+    },
+    {
+      "id": "tests_test_time_utils_test_ensure_timezone_unknown_raises",
+      "label": "test_ensure_timezone_unknown_raises()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "code",
+      "norm_label": "test_ensure_timezone_unknown_raises()",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L56"
+    },
+    {
+      "id": "tests_test_time_utils_test_time_priority_queue",
+      "label": "test_time_priority_queue()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "code",
+      "norm_label": "test_time_priority_queue()",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L68"
+    },
+    {
       "id": "tests_test_general_testremovecomments_test_preserves_strings",
       "label": ".test_preserves_strings()",
       "_callable": true,
@@ -7712,6 +7604,30 @@
       "norm_label": ".test_returns_list()",
       "source_file": "tests/test_group_utils.py",
       "source_location": "L86"
+    },
+    {
+      "id": "subprocess_utils_get_child_pids_linux",
+      "label": "get_child_pids_linux()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "popen",
+      "file_type": "code",
+      "norm_label": "get_child_pids_linux()",
+      "source_file": "subprocess_utils.py",
+      "source_location": "L21"
+    },
+    {
+      "id": "subprocess_utils_get_command_output_as_string",
+      "label": "get_command_output_as_string()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "popen",
+      "file_type": "code",
+      "norm_label": "get_command_output_as_string()",
+      "source_file": "subprocess_utils.py",
+      "source_location": "L91"
     },
     {
       "id": "subprocess_utils_kill_proc",
@@ -7954,28 +7870,52 @@
       "source_location": "L262"
     },
     {
-      "id": "subprocess_utils_get_child_pids_linux",
-      "label": "get_child_pids_linux()",
+      "id": "yaml_utils_pdyaml_pdyaml_call_children_tree_init",
+      "label": ".call_children_tree_init()",
       "_callable": true,
       "_origin": "ast",
       "community": 57,
-      "community_name": "subprocess_utils.py",
+      "community_name": "._run_tree_init",
       "file_type": "code",
-      "norm_label": "get_child_pids_linux()",
-      "source_file": "subprocess_utils.py",
-      "source_location": "L21"
+      "norm_label": ".call_children_tree_init()",
+      "source_file": "yaml_utils/pdyaml.py",
+      "source_location": "L188"
     },
     {
-      "id": "subprocess_utils_get_command_output_as_string",
-      "label": "get_command_output_as_string()",
+      "id": "yaml_utils_pdyaml_pdyaml_initialize_tree",
+      "label": ".initialize_tree()",
       "_callable": true,
       "_origin": "ast",
       "community": 57,
-      "community_name": "subprocess_utils.py",
+      "community_name": "._run_tree_init",
       "file_type": "code",
-      "norm_label": "get_command_output_as_string()",
-      "source_file": "subprocess_utils.py",
-      "source_location": "L91"
+      "norm_label": ".initialize_tree()",
+      "source_file": "yaml_utils/pdyaml.py",
+      "source_location": "L260"
+    },
+    {
+      "id": "yaml_utils_pdyaml_pdyaml_run_tree_init",
+      "label": "._run_tree_init()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 57,
+      "community_name": "._run_tree_init",
+      "file_type": "code",
+      "norm_label": "._run_tree_init()",
+      "source_file": "yaml_utils/pdyaml.py",
+      "source_location": "L248"
+    },
+    {
+      "id": "yaml_utils_pdyaml_pdyaml_tree_init",
+      "label": ".tree_init()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 57,
+      "community_name": "._run_tree_init",
+      "file_type": "code",
+      "norm_label": ".tree_init()",
+      "source_file": "yaml_utils/pdyaml.py",
+      "source_location": "L231"
     },
     {
       "id": "yaml_utils_pdyaml_pdyaml_read_yaml_file",
@@ -7988,18 +7928,6 @@
       "norm_label": ".read_yaml_file()",
       "source_file": "yaml_utils/pdyaml.py",
       "source_location": "L362"
-    },
-    {
-      "id": "file_utils_move_single_file",
-      "label": "move_single_file()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 59,
-      "community_name": "shutil",
-      "file_type": "code",
-      "norm_label": "move_single_file()",
-      "source_file": "file_utils.py",
-      "source_location": "L74"
     },
     {
       "id": "tests_test_crypto_utils_testencryptdecrypt_test_decrypt_returns_original",
@@ -8336,6 +8264,54 @@
       "norm_label": ".test_returns_list()",
       "source_file": "tests/test_group_utils.py",
       "source_location": "L58"
+    },
+    {
+      "id": "tests_test_subprocess_utils_test_subprocess_popen_object",
+      "label": "test_subprocess_popen_object()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 65,
+      "community_name": "test_subprocess_popen_object",
+      "file_type": "code",
+      "norm_label": "test_subprocess_popen_object()",
+      "source_file": "tests/test_subprocess_utils.py",
+      "source_location": "L83"
+    },
+    {
+      "id": "tests_test_subprocess_utils_test_subprocess_popen_object_communicate",
+      "label": "communicate()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 65,
+      "community_name": "test_subprocess_popen_object",
+      "file_type": "code",
+      "norm_label": "communicate()",
+      "source_file": "tests/test_subprocess_utils.py",
+      "source_location": "L91"
+    },
+    {
+      "id": "tests_test_subprocess_utils_test_subprocess_popen_object_init",
+      "label": "__init__()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 65,
+      "community_name": "test_subprocess_popen_object",
+      "file_type": "code",
+      "norm_label": "__init__()",
+      "source_file": "tests/test_subprocess_utils.py",
+      "source_location": "L87"
+    },
+    {
+      "id": "tests_test_subprocess_utils_test_subprocess_popen_object_poll",
+      "label": "poll()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 65,
+      "community_name": "test_subprocess_popen_object",
+      "file_type": "code",
+      "norm_label": "poll()",
+      "source_file": "tests/test_subprocess_utils.py",
+      "source_location": "L97"
     },
     {
       "id": "tests_test_date_utils_testfirstdayofmonth_test_already_first_day",
@@ -8823,11 +8799,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "code",
       "norm_label": "add_auth_yaml_file()",
       "source_file": "crypto_utils/auth_utils.py",
       "source_location": "L27"
+    },
+    {
+      "id": "crypto_utils_auth_utils_create_auth_file",
+      "label": "create_auth_file()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "auth_utils.py",
+      "file_type": "code",
+      "norm_label": "create_auth_file()",
+      "source_file": "crypto_utils/auth_utils.py",
+      "source_location": "L162"
     },
     {
       "id": "crypto_utils_auth_utils_get_auth_credentials",
@@ -8835,7 +8823,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "code",
       "norm_label": "get_auth_credentials()",
       "source_file": "crypto_utils/auth_utils.py",
@@ -8847,35 +8835,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "code",
       "norm_label": "get_auth_dictionary()",
       "source_file": "crypto_utils/auth_utils.py",
       "source_location": "L48"
     },
     {
-      "id": "tests_test_yaml_utils_testfromyamlfile_test_loading_from_file",
-      "label": ".test_loading_from_file()",
+      "id": "crypto_utils_auth_utils_update_auth_file",
+      "label": "update_auth_file()",
       "_callable": true,
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "code",
-      "norm_label": ".test_loading_from_file()",
-      "source_file": "tests/test_yaml_utils.py",
-      "source_location": "L109"
+      "norm_label": "update_auth_file()",
+      "source_file": "crypto_utils/auth_utils.py",
+      "source_location": "L191"
     },
     {
-      "id": "tests_test_yaml_utils_testreadyamlfile_test_reads_local_file",
-      "label": ".test_reads_local_file()",
+      "id": "crypto_utils_auth_utils_update_auth_from_command_line",
+      "label": "update_auth_from_command_line()",
       "_callable": true,
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "code",
-      "norm_label": ".test_reads_local_file()",
-      "source_file": "tests/test_yaml_utils.py",
-      "source_location": "L305"
+      "norm_label": "update_auth_from_command_line()",
+      "source_file": "crypto_utils/auth_utils.py",
+      "source_location": "L255"
     },
     {
       "id": "tests_test_general_testlisttocommastring_test_joins_with_comma",
@@ -8902,40 +8890,16 @@
       "source_location": "L229"
     },
     {
-      "id": "general_load_class_from_file",
-      "label": "load_class_from_file()",
+      "id": "tests_test_general_testfilterstringrepofdict_test_filters_dict_keys",
+      "label": ".test_filters_dict_keys()",
       "_callable": true,
       "_origin": "ast",
       "community": 78,
-      "community_name": "json",
+      "community_name": "TestFilterStringRepOfDict",
       "file_type": "code",
-      "norm_label": "load_class_from_file()",
-      "source_file": "general.py",
-      "source_location": "L546"
-    },
-    {
-      "id": "general_remove_comments",
-      "label": "remove_comments()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "json",
-      "file_type": "code",
-      "norm_label": "remove_comments()",
-      "source_file": "general.py",
-      "source_location": "L83"
-    },
-    {
-      "id": "general_remove_comments_replacer",
-      "label": "replacer()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "json",
-      "file_type": "code",
-      "norm_label": "replacer()",
-      "source_file": "general.py",
-      "source_location": "L86"
+      "norm_label": ".test_filters_dict_keys()",
+      "source_file": "tests/test_general.py",
+      "source_location": "L309"
     },
     {
       "id": "tests_test_general_testmultilinecommajoin_test_with_quotes",
@@ -9406,6 +9370,30 @@
       "source_location": "L87"
     },
     {
+      "id": "general_compress_and_encode_as_base64",
+      "label": "compress_and_encode_as_base64()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 89,
+      "community_name": "crypto_utils.py",
+      "file_type": "code",
+      "norm_label": "compress_and_encode_as_base64()",
+      "source_file": "general.py",
+      "source_location": "L402"
+    },
+    {
+      "id": "general_decompress_and_decode_from_base64",
+      "label": "decompress_and_decode_from_base64()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 89,
+      "community_name": "crypto_utils.py",
+      "file_type": "code",
+      "norm_label": "decompress_and_decode_from_base64()",
+      "source_file": "general.py",
+      "source_location": "L417"
+    },
+    {
       "id": "cache_utils_inmemorycache_assume_locked_put",
       "label": "._assume_locked_put()",
       "_callable": true,
@@ -9682,16 +9670,16 @@
       "source_location": "L95"
     },
     {
-      "id": "tests_test_general_testdecompressanddecodefrombase64_test_round_trip",
-      "label": ".test_round_trip()",
+      "id": "tests_test_yaml_utils_testfromyamlfile_test_loading_from_file",
+      "label": ".test_loading_from_file()",
       "_callable": true,
       "_origin": "ast",
       "community": 96,
-      "community_name": "TestDecompressAndDecodeFromBase64",
+      "community_name": "TestFromYamlFile",
       "file_type": "code",
-      "norm_label": ".test_round_trip()",
-      "source_file": "tests/test_general.py",
-      "source_location": "L391"
+      "norm_label": ".test_loading_from_file()",
+      "source_file": "tests/test_yaml_utils.py",
+      "source_location": "L109"
     },
     {
       "id": "yaml_utils_pdyaml_pdyaml_model_dump_yaml",
@@ -9704,6 +9692,18 @@
       "norm_label": ".model_dump_yaml()",
       "source_file": "yaml_utils/pdyaml.py",
       "source_location": "L278"
+    },
+    {
+      "id": "tests_test_yaml_utils_testreadyamlfile_test_reads_local_file",
+      "label": ".test_reads_local_file()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 98,
+      "community_name": "TestReadYamlFile",
+      "file_type": "code",
+      "norm_label": ".test_reads_local_file()",
+      "source_file": "tests/test_yaml_utils.py",
+      "source_location": "L305"
     },
     {
       "id": "tests_test_file_utils_testgzipfile_test_creates_gzip_file",
@@ -9863,50 +9863,6 @@
       "norm_label": "tests for ionbus_utils package.",
       "source_file": "tests/__init__.py",
       "source_location": "L1"
-    },
-    {
-      "id": "general_py_any",
-      "label": "Any",
-      "_origin": "ast",
-      "community": 103,
-      "community_name": "Any",
-      "file_type": "code",
-      "norm_label": "any",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "general_rationale_123",
-      "label": "Returns true if it is a sequence (including dictionary keys) that is NOT a\u2026",
-      "_origin": "ast",
-      "community": 103,
-      "community_name": "Any",
-      "file_type": "rationale",
-      "norm_label": "returns true if it is a sequence (including dictionary keys) that is not a...",
-      "source_file": "general.py",
-      "source_location": "L123"
-    },
-    {
-      "id": "general_rationale_134",
-      "label": "Designed to convert * args into a single list. For args, it expects one of the\u2026",
-      "_origin": "ast",
-      "community": 103,
-      "community_name": "Any",
-      "file_type": "rationale",
-      "norm_label": "designed to convert * args into a single list. for args, it expects one of the...",
-      "source_file": "general.py",
-      "source_location": "L134"
-    },
-    {
-      "id": "general_rationale_186",
-      "label": "Returns a string representing the list using English syntax. Examples: [] -> \"\"\u2026",
-      "_origin": "ast",
-      "community": 103,
-      "community_name": "Any",
-      "file_type": "rationale",
-      "norm_label": "returns a string representing the list using english syntax. examples: [] -> \"\"...",
-      "source_file": "general.py",
-      "source_location": "L186"
     },
     {
       "id": "tests_test_crypto_utils_rationale_34",
@@ -10129,39 +10085,6 @@
       "source_location": "L300"
     },
     {
-      "id": "crypto_utils_auth_utils_py_namespace",
-      "label": "Namespace",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "code",
-      "norm_label": "namespace",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "exceptions",
-      "label": "exceptions.py",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "code",
-      "norm_label": "exceptions.py",
-      "source_file": "exceptions.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "exceptions_py_exception",
-      "label": "Exception",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "code",
-      "norm_label": "exception",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
       "id": "file_utils",
       "label": "file_utils.py",
       "_origin": "ast",
@@ -10206,59 +10129,15 @@
       "source_location": ""
     },
     {
-      "id": "crypto_utils_auth_utils_rationale_169",
-      "label": "Creates a auth file with the given data.",
+      "id": "general_py_pathlike",
+      "label": "PathLike",
       "_origin": "ast",
       "community": 11,
       "community_name": "os",
-      "file_type": "rationale",
-      "norm_label": "creates a auth file with the given data.",
-      "source_file": "crypto_utils/auth_utils.py",
-      "source_location": "L169"
-    },
-    {
-      "id": "crypto_utils_auth_utils_rationale_195",
-      "label": "Updates a auth file with the given data.",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "rationale",
-      "norm_label": "updates a auth file with the given data.",
-      "source_file": "crypto_utils/auth_utils.py",
-      "source_location": "L195"
-    },
-    {
-      "id": "crypto_utils_auth_utils_rationale_256",
-      "label": "Creates an auth config file from command line options and keyboard input.",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "rationale",
-      "norm_label": "creates an auth config file from command line options and keyboard input.",
-      "source_file": "crypto_utils/auth_utils.py",
-      "source_location": "L256"
-    },
-    {
-      "id": "exceptions_rationale_1",
-      "label": "Utilities for working with exceptions",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "rationale",
-      "norm_label": "utilities for working with exceptions",
-      "source_file": "exceptions.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "exceptions_rationale_12",
-      "label": "Converts exception to a string",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "rationale",
-      "norm_label": "converts exception to a string",
-      "source_file": "exceptions.py",
-      "source_location": "L12"
+      "file_type": "code",
+      "norm_label": "pathlike",
+      "source_file": "",
+      "source_location": ""
     },
     {
       "id": "file_utils_rationale_118",
@@ -10338,6 +10217,17 @@
       "source_location": "L68"
     },
     {
+      "id": "file_utils_rationale_77",
+      "label": "Moves a single file. If new_name exists, it will be deleted before moving.",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "os",
+      "file_type": "rationale",
+      "norm_label": "moves a single file. if new_name exists, it will be deleted before moving.",
+      "source_file": "file_utils.py",
+      "source_location": "L77"
+    },
+    {
       "id": "file_utils_rationale_89",
       "label": "Gzips given file. By default, the original file is removed. unlink_orig: when\u2026",
       "_origin": "ast",
@@ -10349,26 +10239,15 @@
       "source_location": "L89"
     },
     {
-      "id": "general_rationale_362",
-      "label": "Returns value hash for strings or bytes. Uses blake2b unless use_md5 is True.\u2026",
+      "id": "general_rationale_389",
+      "label": "Context manager to temporarily change directory. Note: There is no concern\u2026",
       "_origin": "ast",
       "community": 11,
       "community_name": "os",
       "file_type": "rationale",
-      "norm_label": "returns value hash for strings or bytes. uses blake2b unless use_md5 is true....",
+      "norm_label": "context manager to temporarily change directory. note: there is no concern...",
       "source_file": "general.py",
-      "source_location": "L362"
-    },
-    {
-      "id": "group_utils_rationale_19",
-      "label": "Returns current users username. On a container, this may return None",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "os",
-      "file_type": "rationale",
-      "norm_label": "returns current users username. on a container, this may return none",
-      "source_file": "group_utils.py",
-      "source_location": "L19"
+      "source_location": "L389"
     },
     {
       "id": "tests_test_file_utils_rationale_100",
@@ -10479,39 +10358,6 @@
       "norm_label": "test returns correct file path.",
       "source_file": "tests/test_file_utils.py",
       "source_location": "L94"
-    },
-    {
-      "id": "general_rationale_329",
-      "label": "Function that returns either open or gzip open based on filename ending. To be\u2026",
-      "_origin": "ast",
-      "community": 114,
-      "community_name": "gzip",
-      "file_type": "rationale",
-      "norm_label": "function that returns either open or gzip open based on filename ending. to be...",
-      "source_file": "general.py",
-      "source_location": "L329"
-    },
-    {
-      "id": "general_rationale_406",
-      "label": "Compresses a string using gzip and encodes it with base64. Returns The\u2026",
-      "_origin": "ast",
-      "community": 114,
-      "community_name": "gzip",
-      "file_type": "rationale",
-      "norm_label": "compresses a string using gzip and encodes it with base64. returns the...",
-      "source_file": "general.py",
-      "source_location": "L406"
-    },
-    {
-      "id": "general_rationale_421",
-      "label": "Decompresses a base64-encoded string that was compressed with gzip. Returns The\u2026",
-      "_origin": "ast",
-      "community": 114,
-      "community_name": "gzip",
-      "file_type": "rationale",
-      "norm_label": "decompresses a base64-encoded string that was compressed with gzip. returns the...",
-      "source_file": "general.py",
-      "source_location": "L421"
     },
     {
       "id": "pkg_ionbus_utils",
@@ -10648,17 +10494,6 @@
       "source_location": "L78"
     },
     {
-      "id": "tests_test_subprocess_utils_rationale_84",
-      "label": "SubProcessPopenObject monitors process and captures output.",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "test_subprocess_utils.py",
-      "file_type": "rationale",
-      "norm_label": "subprocesspopenobject monitors process and captures output.",
-      "source_file": "tests/test_subprocess_utils.py",
-      "source_location": "L84"
-    },
-    {
       "id": "tests_test_crypto_utils_rationale_210",
       "label": "Tests for update_auth_file function.",
       "_origin": "ast",
@@ -10747,83 +10582,6 @@
       "source_location": "L455"
     },
     {
-      "id": "enum",
-      "label": "Enum",
-      "_origin": "ast",
-      "community": 124,
-      "community_name": "sys",
-      "file_type": "code",
-      "norm_label": "enum",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "enumerate",
-      "label": "enumerate.py",
-      "_origin": "ast",
-      "community": 124,
-      "community_name": "sys",
-      "file_type": "code",
-      "norm_label": "enumerate.py",
-      "source_file": "enumerate.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "enumerate_rationale_1",
-      "label": "C++ style enum with more functionality than Python 3's enum. Also includes\u2026",
-      "_origin": "ast",
-      "community": 124,
-      "community_name": "sys",
-      "file_type": "rationale",
-      "norm_label": "c++ style enum with more functionality than python 3's enum. also includes...",
-      "source_file": "enumerate.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "general_rationale_436",
-      "label": "Given enum class and a string, will return value for enum where label matches\u2026",
-      "_origin": "ast",
-      "community": 124,
-      "community_name": "sys",
-      "file_type": "rationale",
-      "norm_label": "given enum class and a string, will return value for enum where label matches...",
-      "source_file": "general.py",
-      "source_location": "L436"
-    },
-    {
-      "id": "general_rationale_518",
-      "label": "Sets up environment variable REQUESTS_CA_BUNDLE",
-      "_origin": "ast",
-      "community": 125,
-      "community_name": "get_https_cert_filename",
-      "file_type": "rationale",
-      "norm_label": "sets up environment variable requests_ca_bundle",
-      "source_file": "general.py",
-      "source_location": "L518"
-    },
-    {
-      "id": "general_rationale_534",
-      "label": "Returns appropriate HTTPS certificate filename",
-      "_origin": "ast",
-      "community": 125,
-      "community_name": "get_https_cert_filename",
-      "file_type": "rationale",
-      "norm_label": "returns appropriate https certificate filename",
-      "source_file": "general.py",
-      "source_location": "L534"
-    },
-    {
-      "id": "init",
-      "label": "__init__.py",
-      "_origin": "ast",
-      "community": 126,
-      "community_name": "test_cache_utils.py",
-      "file_type": "code",
-      "norm_label": "__init__.py",
-      "source_file": "__init__.py",
-      "source_location": "L1"
-    },
-    {
       "id": "tests_test_cache_utils",
       "label": "test_cache_utils.py",
       "_origin": "ast",
@@ -10832,17 +10590,6 @@
       "file_type": "code",
       "norm_label": "test_cache_utils.py",
       "source_file": "tests/test_cache_utils.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "init_rationale_1",
-      "label": "ionbus_utils - A collection of Python utilities for common development tasks.\u2026",
-      "_origin": "ast",
-      "community": 126,
-      "community_name": "test_cache_utils.py",
-      "file_type": "rationale",
-      "norm_label": "ionbus_utils - a collection of python utilities for common development tasks....",
-      "source_file": "__init__.py",
       "source_location": "L1"
     },
     {
@@ -10921,50 +10668,6 @@
       "norm_label": "falls back to previous cache file when today's cache is absent.",
       "source_file": "tests/test_cache_utils.py",
       "source_location": "L80"
-    },
-    {
-      "id": "namedtuple",
-      "label": "namedtuple",
-      "_origin": "ast",
-      "community": 128,
-      "community_name": "dict_to_namedtuple",
-      "file_type": "code",
-      "norm_label": "namedtuple",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "general_rationale_293",
-      "label": "Converts dictionary into named tuple. Warning: If values of dictionary are not\u2026",
-      "_origin": "ast",
-      "community": 128,
-      "community_name": "dict_to_namedtuple",
-      "file_type": "rationale",
-      "norm_label": "converts dictionary into named tuple. warning: if values of dictionary are not...",
-      "source_file": "general.py",
-      "source_location": "L293"
-    },
-    {
-      "id": "moduletype",
-      "label": "ModuleType",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "package_version_tuple",
-      "file_type": "code",
-      "norm_label": "moduletype",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "general_rationale_160",
-      "label": "Converts python package version into tuple of integers",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "package_version_tuple",
-      "file_type": "rationale",
-      "norm_label": "converts python package version into tuple of integers",
-      "source_file": "general.py",
-      "source_location": "L160"
     },
     {
       "id": "agent_skill",
@@ -11321,17 +11024,6 @@
       "source_location": "L1"
     },
     {
-      "id": "general_rationale_303",
-      "label": "Input is nested dictionary with possible dictionary and other values. Any\u2026",
-      "_origin": "ast",
-      "community": 133,
-      "community_name": "recursively_uppercase_dict_keys",
-      "file_type": "rationale",
-      "norm_label": "input is nested dictionary with possible dictionary and other values. any...",
-      "source_file": "general.py",
-      "source_location": "L303"
-    },
-    {
       "id": "tests_test_agent_skill",
       "label": "test_agent_skill.py",
       "_origin": "ast",
@@ -11596,26 +11288,15 @@
       "source_location": "L53"
     },
     {
-      "id": "git_utils_auto_tag",
-      "label": "auto_tag.py",
+      "id": "crypto_utils_init",
+      "label": "crypto_utils/__init__.py",
       "_origin": "ast",
       "community": 17,
       "community_name": "pathlib",
       "file_type": "code",
-      "norm_label": "auto_tag.py",
-      "source_file": "git_utils/auto_tag.py",
+      "norm_label": "crypto_utils/__init__.py",
+      "source_file": "crypto_utils/__init__.py",
       "source_location": "L1"
-    },
-    {
-      "id": "git_utils_auto_tag_py_namespace",
-      "label": "Namespace",
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "pathlib",
-      "file_type": "code",
-      "norm_label": "namespace",
-      "source_file": "",
-      "source_location": ""
     },
     {
       "id": "tests_test_base_utils",
@@ -11629,14 +11310,14 @@
       "source_location": "L1"
     },
     {
-      "id": "tests_test_date_utils",
-      "label": "test_date_utils.py",
+      "id": "tests_test_crypto_utils",
+      "label": "test_crypto_utils.py",
       "_origin": "ast",
       "community": 17,
       "community_name": "pathlib",
       "file_type": "code",
-      "norm_label": "test_date_utils.py",
-      "source_file": "tests/test_date_utils.py",
+      "norm_label": "test_crypto_utils.py",
+      "source_file": "tests/test_crypto_utils.py",
       "source_location": "L1"
     },
     {
@@ -11706,25 +11387,14 @@
       "source_location": "L1"
     },
     {
-      "id": "tests_test_regex_utils",
-      "label": "test_regex_utils.py",
+      "id": "tests_test_yaml_utils",
+      "label": "test_yaml_utils.py",
       "_origin": "ast",
       "community": 17,
       "community_name": "pathlib",
       "file_type": "code",
-      "norm_label": "test_regex_utils.py",
-      "source_file": "tests/test_regex_utils.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "git_utils_auto_tag_rationale_1",
-      "label": "Automatically generates and tags release.",
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "pathlib",
-      "file_type": "rationale",
-      "norm_label": "automatically generates and tags release.",
-      "source_file": "git_utils/auto_tag.py",
+      "norm_label": "test_yaml_utils.py",
+      "source_file": "tests/test_yaml_utils.py",
       "source_location": "L1"
     },
     {
@@ -11739,14 +11409,14 @@
       "source_location": "L1"
     },
     {
-      "id": "tests_test_date_utils_rationale_1",
-      "label": "Tests for date_utils.py module.",
+      "id": "tests_test_crypto_utils_rationale_1",
+      "label": "Tests for crypto_utils module.",
       "_origin": "ast",
       "community": 17,
       "community_name": "pathlib",
       "file_type": "rationale",
-      "norm_label": "tests for date_utils.py module.",
-      "source_file": "tests/test_date_utils.py",
+      "norm_label": "tests for crypto_utils module.",
+      "source_file": "tests/test_crypto_utils.py",
       "source_location": "L1"
     },
     {
@@ -11816,14 +11486,14 @@
       "source_location": "L1"
     },
     {
-      "id": "tests_test_regex_utils_rationale_1",
-      "label": "Tests for regex_utils.py module.",
+      "id": "tests_test_yaml_utils_rationale_1",
+      "label": "Tests for yaml_utils module (PDYaml).",
       "_origin": "ast",
       "community": 17,
       "community_name": "pathlib",
       "file_type": "rationale",
-      "norm_label": "tests for regex_utils.py module.",
-      "source_file": "tests/test_regex_utils.py",
+      "norm_label": "tests for yaml_utils module (pdyaml).",
+      "source_file": "tests/test_yaml_utils.py",
       "source_location": "L1"
     },
     {
@@ -12012,50 +11682,6 @@
       "norm_label": "config with default_values for hierarchical lookup.",
       "source_file": "tests/test_yaml_utils.py",
       "source_location": "L40"
-    },
-    {
-      "id": "yaml_utils_pdyaml_rationale_189",
-      "label": "Call tree_init() on all PDYaml children, followed by their children's tree_init\u2026",
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "PDYaml",
-      "file_type": "rationale",
-      "norm_label": "call tree_init() on all pdyaml children, followed by their children's tree_init...",
-      "source_file": "yaml_utils/pdyaml.py",
-      "source_location": "L189"
-    },
-    {
-      "id": "yaml_utils_pdyaml_rationale_232",
-      "label": "Called after the entire tree has been constructed and parent links are set.\u2026",
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "PDYaml",
-      "file_type": "rationale",
-      "norm_label": "called after the entire tree has been constructed and parent links are set....",
-      "source_file": "yaml_utils/pdyaml.py",
-      "source_location": "L232"
-    },
-    {
-      "id": "yaml_utils_pdyaml_rationale_249",
-      "label": "Internal method to run tree_init once per instance. Prevents duplicate calls\u2026",
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "PDYaml",
-      "file_type": "rationale",
-      "norm_label": "internal method to run tree_init once per instance. prevents duplicate calls...",
-      "source_file": "yaml_utils/pdyaml.py",
-      "source_location": "L249"
-    },
-    {
-      "id": "yaml_utils_pdyaml_rationale_261",
-      "label": "Manually trigger tree_init on this object and all children. NOTE: This method\u2026",
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "PDYaml",
-      "file_type": "rationale",
-      "norm_label": "manually trigger tree_init on this object and all children. note: this method...",
-      "source_file": "yaml_utils/pdyaml.py",
-      "source_location": "L261"
     },
     {
       "id": "yaml_utils_pdyaml_rationale_38",
@@ -12377,114 +12003,81 @@
       "source_location": "L96"
     },
     {
-      "id": "tests_test_time_utils",
-      "label": "test_time_utils.py",
+      "id": "crypto_utils_auth_utils_py_argumentparser",
+      "label": "ArgumentParser",
       "_origin": "ast",
       "community": 20,
-      "community_name": "test_time_utils.py",
+      "community_name": "argparse",
       "file_type": "code",
-      "norm_label": "test_time_utils.py",
-      "source_file": "tests/test_time_utils.py",
+      "norm_label": "argumentparser",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "general_classes",
+      "label": "general_classes.py",
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "argparse",
+      "file_type": "code",
+      "norm_label": "general_classes.py",
+      "source_file": "general_classes.py",
       "source_location": "L1"
     },
     {
-      "id": "tests_test_time_utils_rationale_1",
-      "label": "Tests for time_utils module.",
+      "id": "git_utils_auto_tag",
+      "label": "auto_tag.py",
       "_origin": "ast",
       "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "rationale",
-      "norm_label": "tests for time_utils module.",
-      "source_file": "tests/test_time_utils.py",
+      "community_name": "argparse",
+      "file_type": "code",
+      "norm_label": "auto_tag.py",
+      "source_file": "git_utils/auto_tag.py",
       "source_location": "L1"
     },
     {
-      "id": "tests_test_time_utils_rationale_19",
-      "label": "ensure_time handles strings and minute counts.",
+      "id": "git_utils_auto_tag_py_argumentparser",
+      "label": "ArgumentParser",
       "_origin": "ast",
       "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "rationale",
-      "norm_label": "ensure_time handles strings and minute counts.",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L19"
+      "community_name": "argparse",
+      "file_type": "code",
+      "norm_label": "argumentparser",
+      "source_file": "",
+      "source_location": ""
     },
     {
-      "id": "tests_test_time_utils_rationale_27",
-      "label": "Numeric with timedelta_number_unit is relative to now.",
+      "id": "git_utils_auto_tag_py_namespace",
+      "label": "Namespace",
       "_origin": "ast",
       "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "rationale",
-      "norm_label": "numeric with timedelta_number_unit is relative to now.",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L27"
+      "community_name": "argparse",
+      "file_type": "code",
+      "norm_label": "namespace",
+      "source_file": "",
+      "source_location": ""
     },
     {
-      "id": "tests_test_time_utils_rationale_33",
-      "label": "Combines date and time respecting timezone optionality.",
+      "id": "crypto_utils_auth_utils_rationale_204",
+      "label": "Create an argument parser. Should always have at least --debug option",
       "_origin": "ast",
       "community": 20,
-      "community_name": "test_time_utils.py",
+      "community_name": "argparse",
       "file_type": "rationale",
-      "norm_label": "combines date and time respecting timezone optionality.",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L33"
+      "norm_label": "create an argument parser. should always have at least --debug option",
+      "source_file": "crypto_utils/auth_utils.py",
+      "source_location": "L204"
     },
     {
-      "id": "tests_test_time_utils_rationale_40",
-      "label": "Target time on same trade date when before start time.",
+      "id": "git_utils_auto_tag_rationale_1",
+      "label": "Automatically generates and tags release.",
       "_origin": "ast",
       "community": 20,
-      "community_name": "test_time_utils.py",
+      "community_name": "argparse",
       "file_type": "rationale",
-      "norm_label": "target time on same trade date when before start time.",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L40"
-    },
-    {
-      "id": "tests_test_time_utils_rationale_51",
-      "label": "Invalid time strings raise RuntimeError.",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "rationale",
-      "norm_label": "invalid time strings raise runtimeerror.",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L51"
-    },
-    {
-      "id": "tests_test_time_utils_rationale_57",
-      "label": "ensure_timezone raises when zone cannot be resolved.",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "rationale",
-      "norm_label": "ensure_timezone raises when zone cannot be resolved.",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L57"
-    },
-    {
-      "id": "tests_test_time_utils_rationale_63",
-      "label": "Known codes resolve to ZoneInfo objects.",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "rationale",
-      "norm_label": "known codes resolve to zoneinfo objects.",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L63"
-    },
-    {
-      "id": "tests_test_time_utils_rationale_69",
-      "label": "TimePriorityQueue orders items by time and uses now_func.",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "test_time_utils.py",
-      "file_type": "rationale",
-      "norm_label": "timepriorityqueue orders items by time and uses now_func.",
-      "source_file": "tests/test_time_utils.py",
-      "source_location": "L69"
+      "norm_label": "automatically generates and tags release.",
+      "source_file": "git_utils/auto_tag.py",
+      "source_location": "L1"
     },
     {
       "id": "tests_test_logging_utils_rationale_122",
@@ -13081,6 +12674,28 @@
       "source_location": "L98"
     },
     {
+      "id": "exceptions",
+      "label": "exceptions.py",
+      "_origin": "ast",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "file_type": "code",
+      "norm_label": "exceptions.py",
+      "source_file": "exceptions.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "exceptions_py_exception",
+      "label": "Exception",
+      "_origin": "ast",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "file_type": "code",
+      "norm_label": "exception",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "group_utils",
       "label": "group_utils.py",
       "_origin": "ast",
@@ -13092,6 +12707,28 @@
       "source_location": "L1"
     },
     {
+      "id": "exceptions_rationale_1",
+      "label": "Utilities for working with exceptions",
+      "_origin": "ast",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "file_type": "rationale",
+      "norm_label": "utilities for working with exceptions",
+      "source_file": "exceptions.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "exceptions_rationale_12",
+      "label": "Converts exception to a string",
+      "_origin": "ast",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "file_type": "rationale",
+      "norm_label": "converts exception to a string",
+      "source_file": "exceptions.py",
+      "source_location": "L12"
+    },
+    {
       "id": "group_utils_rationale_1",
       "label": "Group membership utilities.",
       "_origin": "ast",
@@ -13101,6 +12738,17 @@
       "norm_label": "group membership utilities.",
       "source_file": "group_utils.py",
       "source_location": "L1"
+    },
+    {
+      "id": "group_utils_rationale_19",
+      "label": "Returns current users username. On a container, this may return None",
+      "_origin": "ast",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "file_type": "rationale",
+      "norm_label": "returns current users username. on a container, this may return none",
+      "source_file": "group_utils.py",
+      "source_location": "L19"
     },
     {
       "id": "group_utils_rationale_31",
@@ -13785,6 +13433,17 @@
       "source_location": "L48"
     },
     {
+      "id": "enum",
+      "label": "Enum",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "enum",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "general",
       "label": "general.py",
       "_origin": "ast",
@@ -13796,15 +13455,70 @@
       "source_location": "L1"
     },
     {
-      "id": "general_py_pathlike",
-      "label": "PathLike",
+      "id": "general_py_any",
+      "label": "Any",
       "_origin": "ast",
       "community": 30,
       "community_name": "general.py",
       "file_type": "code",
-      "norm_label": "pathlike",
+      "norm_label": "any",
       "source_file": "",
       "source_location": ""
+    },
+    {
+      "id": "general_py_path",
+      "label": "Path",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "path",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "moduletype",
+      "label": "ModuleType",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "moduletype",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "namedtuple",
+      "label": "namedtuple",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "code",
+      "norm_label": "namedtuple",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "general_rationale_123",
+      "label": "Returns true if it is a sequence (including dictionary keys) that is NOT a\u2026",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "returns true if it is a sequence (including dictionary keys) that is not a...",
+      "source_file": "general.py",
+      "source_location": "L123"
+    },
+    {
+      "id": "general_rationale_134",
+      "label": "Designed to convert * args into a single list. For args, it expects one of the\u2026",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "designed to convert * args into a single list. for args, it expects one of the...",
+      "source_file": "general.py",
+      "source_location": "L134"
     },
     {
       "id": "general_rationale_153",
@@ -13816,6 +13530,17 @@
       "norm_label": "extracts user name from email",
       "source_file": "general.py",
       "source_location": "L153"
+    },
+    {
+      "id": "general_rationale_160",
+      "label": "Converts python package version into tuple of integers",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "converts python package version into tuple of integers",
+      "source_file": "general.py",
+      "source_location": "L160"
     },
     {
       "id": "general_rationale_170",
@@ -13840,6 +13565,39 @@
       "source_location": "L178"
     },
     {
+      "id": "general_rationale_186",
+      "label": "Returns a string representing the list using English syntax. Examples: [] -> \"\"\u2026",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "returns a string representing the list using english syntax. examples: [] -> \"\"...",
+      "source_file": "general.py",
+      "source_location": "L186"
+    },
+    {
+      "id": "general_rationale_293",
+      "label": "Converts dictionary into named tuple. Warning: If values of dictionary are not\u2026",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "converts dictionary into named tuple. warning: if values of dictionary are not...",
+      "source_file": "general.py",
+      "source_location": "L293"
+    },
+    {
+      "id": "general_rationale_303",
+      "label": "Input is nested dictionary with possible dictionary and other values. Any\u2026",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "input is nested dictionary with possible dictionary and other values. any...",
+      "source_file": "general.py",
+      "source_location": "L303"
+    },
+    {
       "id": "general_rationale_320",
       "label": "Returns current user email address. Returns empty string if no user is found",
       "_origin": "ast",
@@ -13849,6 +13607,17 @@
       "norm_label": "returns current user email address. returns empty string if no user is found",
       "source_file": "general.py",
       "source_location": "L320"
+    },
+    {
+      "id": "general_rationale_329",
+      "label": "Function that returns either open or gzip open based on filename ending. To be\u2026",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "function that returns either open or gzip open based on filename ending. to be...",
+      "source_file": "general.py",
+      "source_location": "L329"
     },
     {
       "id": "general_rationale_349",
@@ -13862,15 +13631,26 @@
       "source_location": "L349"
     },
     {
-      "id": "general_rationale_389",
-      "label": "Context manager to temporarily change directory. Note: There is no concern\u2026",
+      "id": "general_rationale_362",
+      "label": "Returns value hash for strings or bytes. Uses blake2b unless use_md5 is True.\u2026",
       "_origin": "ast",
       "community": 30,
       "community_name": "general.py",
       "file_type": "rationale",
-      "norm_label": "context manager to temporarily change directory. note: there is no concern...",
+      "norm_label": "returns value hash for strings or bytes. uses blake2b unless use_md5 is true....",
       "source_file": "general.py",
-      "source_location": "L389"
+      "source_location": "L362"
+    },
+    {
+      "id": "general_rationale_436",
+      "label": "Given enum class and a string, will return value for enum where label matches\u2026",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "given enum class and a string, will return value for enum where label matches...",
+      "source_file": "general.py",
+      "source_location": "L436"
     },
     {
       "id": "general_rationale_447",
@@ -13904,6 +13684,72 @@
       "norm_label": "returns timestamped id. this id is not guaranteed to be unique. uses...",
       "source_file": "general.py",
       "source_location": "L478"
+    },
+    {
+      "id": "general_rationale_518",
+      "label": "Sets up environment variable REQUESTS_CA_BUNDLE",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "sets up environment variable requests_ca_bundle",
+      "source_file": "general.py",
+      "source_location": "L518"
+    },
+    {
+      "id": "general_rationale_534",
+      "label": "Returns appropriate HTTPS certificate filename",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "returns appropriate https certificate filename",
+      "source_file": "general.py",
+      "source_location": "L534"
+    },
+    {
+      "id": "general_rationale_551",
+      "label": "Dynamically load a class from a Python file. Useful for plugin systems where\u2026",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "dynamically load a class from a python file. useful for plugin systems where...",
+      "source_file": "general.py",
+      "source_location": "L551"
+    },
+    {
+      "id": "general_rationale_60",
+      "label": "Reads json from filename, dealing with both comments and trailing commas",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "reads json from filename, dealing with both comments and trailing commas",
+      "source_file": "general.py",
+      "source_location": "L60"
+    },
+    {
+      "id": "general_rationale_73",
+      "label": "Reads json from string 'contents' dealing with both comments and trailing commas",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "reads json from string 'contents' dealing with both comments and trailing commas",
+      "source_file": "general.py",
+      "source_location": "L73"
+    },
+    {
+      "id": "general_rationale_84",
+      "label": "Removes comments and trailing commas from JSON string",
+      "_origin": "ast",
+      "community": 30,
+      "community_name": "general.py",
+      "file_type": "rationale",
+      "norm_label": "removes comments and trailing commas from json string",
+      "source_file": "general.py",
+      "source_location": "L84"
     },
     {
       "id": "general_rationale_98",
@@ -14720,6 +14566,17 @@
       "source_location": ""
     },
     {
+      "id": "tests_test_release_py_fixture",
+      "label": "fixture",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "test_release.py",
+      "file_type": "code",
+      "norm_label": "fixture",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "tests_test_release_py_path",
       "label": "Path",
       "_origin": "ast",
@@ -14740,6 +14597,17 @@
       "norm_label": "release entry-point checks using a disposable repository.",
       "source_file": "tests/test_release.py",
       "source_location": "L1"
+    },
+    {
+      "id": "tests_test_release_rationale_38",
+      "label": "Use the Utils configuration in a disposable Git repository.",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "test_release.py",
+      "file_type": "rationale",
+      "norm_label": "use the utils configuration in a disposable git repository.",
+      "source_file": "tests/test_release.py",
+      "source_location": "L38"
     },
     {
       "id": "tests_test_release_rationale_60",
@@ -14819,28 +14687,6 @@
       "source_location": "L102"
     },
     {
-      "id": "tests_test_general_rationale_307",
-      "label": "Tests for filter_string_rep_of_dict function.",
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "test_general.py",
-      "file_type": "rationale",
-      "norm_label": "tests for filter_string_rep_of_dict function.",
-      "source_file": "tests/test_general.py",
-      "source_location": "L307"
-    },
-    {
-      "id": "tests_test_general_rationale_310",
-      "label": "Test filters dictionary keys.",
-      "_origin": "ast",
-      "community": 38,
-      "community_name": "test_general.py",
-      "file_type": "rationale",
-      "norm_label": "test filters dictionary keys.",
-      "source_file": "tests/test_general.py",
-      "source_location": "L310"
-    },
-    {
       "id": "tests_test_general_rationale_374",
       "label": "Tests for compress_and_encode_as_base64 function.",
       "_origin": "ast",
@@ -14861,6 +14707,28 @@
       "norm_label": "test compresses and encodes string.",
       "source_file": "tests/test_general.py",
       "source_location": "L377"
+    },
+    {
+      "id": "tests_test_general_rationale_389",
+      "label": "Tests for decompress_and_decode_from_base64 function.",
+      "_origin": "ast",
+      "community": 38,
+      "community_name": "test_general.py",
+      "file_type": "rationale",
+      "norm_label": "tests for decompress_and_decode_from_base64 function.",
+      "source_file": "tests/test_general.py",
+      "source_location": "L389"
+    },
+    {
+      "id": "tests_test_general_rationale_392",
+      "label": "Test compress and decompress round trip.",
+      "_origin": "ast",
+      "community": 38,
+      "community_name": "test_general.py",
+      "file_type": "rationale",
+      "norm_label": "test compress and decompress round trip.",
+      "source_file": "tests/test_general.py",
+      "source_location": "L392"
     },
     {
       "id": "tests_test_general_rationale_99",
@@ -15589,28 +15457,6 @@
       "source_location": "L185"
     },
     {
-      "id": "yaml_utils_pdyaml",
-      "label": "pdyaml.py",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "typing",
-      "file_type": "code",
-      "norm_label": "pdyaml.py",
-      "source_file": "yaml_utils/pdyaml.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "yaml_utils_pdyaml_rationale_1",
-      "label": "PDYaml - A Pydantic BaseModel extension with YAML support and hierarchical\u2026",
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "typing",
-      "file_type": "rationale",
-      "norm_label": "pdyaml - a pydantic basemodel extension with yaml support and hierarchical...",
-      "source_file": "yaml_utils/pdyaml.py",
-      "source_location": "L1"
-    },
-    {
       "id": "yaml_utils_pdyaml_rationale_126",
       "label": "Called after model initialization. Only the root object of a tree construction\u2026",
       "_origin": "ast",
@@ -15820,7 +15666,7 @@
       "source_location": "L1"
     },
     {
-      "id": "tests_test_agent_skill_packaging_rationale_127",
+      "id": "tests_test_agent_skill_packaging_rationale_128",
       "label": "Read resources without depending on an installed copy.",
       "_origin": "ast",
       "community": 44,
@@ -15828,10 +15674,10 @@
       "file_type": "rationale",
       "norm_label": "read resources without depending on an installed copy.",
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L127"
+      "source_location": "L128"
     },
     {
-      "id": "tests_test_agent_skill_packaging_rationale_155",
+      "id": "tests_test_agent_skill_packaging_rationale_156",
       "label": "Read guides from an editable checkout with the generated version.",
       "_origin": "ast",
       "community": 44,
@@ -15839,7 +15685,7 @@
       "file_type": "rationale",
       "norm_label": "read guides from an editable checkout with the generated version.",
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L155"
+      "source_location": "L156"
     },
     {
       "id": "tests_test_agent_skill_packaging_rationale_20",
@@ -16205,6 +16051,17 @@
       "source_location": "L96"
     },
     {
+      "id": "init",
+      "label": "__init__.py",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "code",
+      "norm_label": "__init__.py",
+      "source_file": "__init__.py",
+      "source_location": "L1"
+    },
+    {
       "id": "tests_test_pandas_utils",
       "label": "test_pandas_utils.py",
       "_origin": "ast",
@@ -16213,6 +16070,28 @@
       "file_type": "code",
       "norm_label": "test_pandas_utils.py",
       "source_file": "tests/test_pandas_utils.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_time_utils",
+      "label": "test_time_utils.py",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "code",
+      "norm_label": "test_time_utils.py",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "init_rationale_1",
+      "label": "ionbus_utils - A collection of Python utilities for common development tasks.\u2026",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "rationale",
+      "norm_label": "ionbus_utils - a collection of python utilities for common development tasks....",
+      "source_file": "__init__.py",
       "source_location": "L1"
     },
     {
@@ -16326,6 +16205,105 @@
       "source_location": "L88"
     },
     {
+      "id": "tests_test_time_utils_rationale_1",
+      "label": "Tests for time_utils module.",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "rationale",
+      "norm_label": "tests for time_utils module.",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_time_utils_rationale_19",
+      "label": "ensure_time handles strings and minute counts.",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "rationale",
+      "norm_label": "ensure_time handles strings and minute counts.",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L19"
+    },
+    {
+      "id": "tests_test_time_utils_rationale_27",
+      "label": "Numeric with timedelta_number_unit is relative to now.",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "rationale",
+      "norm_label": "numeric with timedelta_number_unit is relative to now.",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L27"
+    },
+    {
+      "id": "tests_test_time_utils_rationale_33",
+      "label": "Combines date and time respecting timezone optionality.",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "rationale",
+      "norm_label": "combines date and time respecting timezone optionality.",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L33"
+    },
+    {
+      "id": "tests_test_time_utils_rationale_40",
+      "label": "Target time on same trade date when before start time.",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "rationale",
+      "norm_label": "target time on same trade date when before start time.",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L40"
+    },
+    {
+      "id": "tests_test_time_utils_rationale_51",
+      "label": "Invalid time strings raise RuntimeError.",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "rationale",
+      "norm_label": "invalid time strings raise runtimeerror.",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L51"
+    },
+    {
+      "id": "tests_test_time_utils_rationale_57",
+      "label": "ensure_timezone raises when zone cannot be resolved.",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "rationale",
+      "norm_label": "ensure_timezone raises when zone cannot be resolved.",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L57"
+    },
+    {
+      "id": "tests_test_time_utils_rationale_63",
+      "label": "Known codes resolve to ZoneInfo objects.",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "rationale",
+      "norm_label": "known codes resolve to zoneinfo objects.",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L63"
+    },
+    {
+      "id": "tests_test_time_utils_rationale_69",
+      "label": "TimePriorityQueue orders items by time and uses now_func.",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "file_type": "rationale",
+      "norm_label": "timepriorityqueue orders items by time and uses now_func.",
+      "source_file": "tests/test_time_utils.py",
+      "source_location": "L69"
+    },
+    {
       "id": "tests_test_general_rationale_43",
       "label": "Tests for remove_comments function.",
       "_origin": "ast",
@@ -16425,6 +16403,50 @@
       "source_location": "L97"
     },
     {
+      "id": "subprocess_utils",
+      "label": "subprocess_utils.py",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "popen",
+      "file_type": "code",
+      "norm_label": "subprocess_utils.py",
+      "source_file": "subprocess_utils.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "subprocess_utils_py_any",
+      "label": "Any",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "popen",
+      "file_type": "code",
+      "norm_label": "any",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "subprocess_utils_py_completedprocess",
+      "label": "CompletedProcess",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "popen",
+      "file_type": "code",
+      "norm_label": "completedprocess",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "subprocess_utils_rationale_1",
+      "label": "Handles windows/linux subprocess differences",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "popen",
+      "file_type": "rationale",
+      "norm_label": "handles windows/linux subprocess differences",
+      "source_file": "subprocess_utils.py",
+      "source_location": "L1"
+    },
+    {
       "id": "subprocess_utils_rationale_103",
       "label": "Tries to kill process. Returns True if successful",
       "_origin": "ast",
@@ -16434,6 +16456,17 @@
       "norm_label": "tries to kill process. returns true if successful",
       "source_file": "subprocess_utils.py",
       "source_location": "L103"
+    },
+    {
+      "id": "subprocess_utils_rationale_104",
+      "label": "# TODO: Implement checking of successful",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "popen",
+      "file_type": "rationale",
+      "norm_label": "# todo: implement checking of successful",
+      "source_file": "subprocess_utils.py",
+      "source_location": "L104"
     },
     {
       "id": "subprocess_utils_rationale_118",
@@ -16480,6 +16513,17 @@
       "source_location": "L163"
     },
     {
+      "id": "subprocess_utils_rationale_24",
+      "label": "Returns a list lf all child process IDs in linux",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "popen",
+      "file_type": "rationale",
+      "norm_label": "returns a list lf all child process ids in linux",
+      "source_file": "subprocess_utils.py",
+      "source_location": "L24"
+    },
+    {
       "id": "subprocess_utils_rationale_44",
       "label": "Calls subprocess Popen appropriately for the given operating system. This is\u2026",
       "_origin": "ast",
@@ -16489,6 +16533,28 @@
       "norm_label": "calls subprocess popen appropriately for the given operating system. this is...",
       "source_file": "subprocess_utils.py",
       "source_location": "L44"
+    },
+    {
+      "id": "subprocess_utils_rationale_75",
+      "label": "Runs command (waiting for it to finish) and returns output as subprocess\u2026",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "popen",
+      "file_type": "rationale",
+      "norm_label": "runs command (waiting for it to finish) and returns output as subprocess...",
+      "source_file": "subprocess_utils.py",
+      "source_location": "L75"
+    },
+    {
+      "id": "subprocess_utils_rationale_95",
+      "label": "runs command (waiting for it to finihs) and returns output as string.\u2026",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "popen",
+      "file_type": "rationale",
+      "norm_label": "runs command (waiting for it to finihs) and returns output as string....",
+      "source_file": "subprocess_utils.py",
+      "source_location": "L95"
     },
     {
       "id": "tests_test_base_utils_rationale_167",
@@ -16678,92 +16744,48 @@
       "source_location": "L268"
     },
     {
-      "id": "subprocess_utils",
-      "label": "subprocess_utils.py",
+      "id": "yaml_utils_pdyaml_rationale_189",
+      "label": "Call tree_init() on all PDYaml children, followed by their children's tree_init\u2026",
       "_origin": "ast",
       "community": 57,
-      "community_name": "subprocess_utils.py",
-      "file_type": "code",
-      "norm_label": "subprocess_utils.py",
-      "source_file": "subprocess_utils.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "subprocess_utils_py_any",
-      "label": "Any",
-      "_origin": "ast",
-      "community": 57,
-      "community_name": "subprocess_utils.py",
-      "file_type": "code",
-      "norm_label": "any",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "subprocess_utils_py_completedprocess",
-      "label": "CompletedProcess",
-      "_origin": "ast",
-      "community": 57,
-      "community_name": "subprocess_utils.py",
-      "file_type": "code",
-      "norm_label": "completedprocess",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "subprocess_utils_rationale_1",
-      "label": "Handles windows/linux subprocess differences",
-      "_origin": "ast",
-      "community": 57,
-      "community_name": "subprocess_utils.py",
+      "community_name": "._run_tree_init",
       "file_type": "rationale",
-      "norm_label": "handles windows/linux subprocess differences",
-      "source_file": "subprocess_utils.py",
-      "source_location": "L1"
+      "norm_label": "call tree_init() on all pdyaml children, followed by their children's tree_init...",
+      "source_file": "yaml_utils/pdyaml.py",
+      "source_location": "L189"
     },
     {
-      "id": "subprocess_utils_rationale_104",
-      "label": "# TODO: Implement checking of successful",
+      "id": "yaml_utils_pdyaml_rationale_232",
+      "label": "Called after the entire tree has been constructed and parent links are set.\u2026",
       "_origin": "ast",
       "community": 57,
-      "community_name": "subprocess_utils.py",
+      "community_name": "._run_tree_init",
       "file_type": "rationale",
-      "norm_label": "# todo: implement checking of successful",
-      "source_file": "subprocess_utils.py",
-      "source_location": "L104"
+      "norm_label": "called after the entire tree has been constructed and parent links are set....",
+      "source_file": "yaml_utils/pdyaml.py",
+      "source_location": "L232"
     },
     {
-      "id": "subprocess_utils_rationale_24",
-      "label": "Returns a list lf all child process IDs in linux",
+      "id": "yaml_utils_pdyaml_rationale_249",
+      "label": "Internal method to run tree_init once per instance. Prevents duplicate calls\u2026",
       "_origin": "ast",
       "community": 57,
-      "community_name": "subprocess_utils.py",
+      "community_name": "._run_tree_init",
       "file_type": "rationale",
-      "norm_label": "returns a list lf all child process ids in linux",
-      "source_file": "subprocess_utils.py",
-      "source_location": "L24"
+      "norm_label": "internal method to run tree_init once per instance. prevents duplicate calls...",
+      "source_file": "yaml_utils/pdyaml.py",
+      "source_location": "L249"
     },
     {
-      "id": "subprocess_utils_rationale_75",
-      "label": "Runs command (waiting for it to finish) and returns output as subprocess\u2026",
+      "id": "yaml_utils_pdyaml_rationale_261",
+      "label": "Manually trigger tree_init on this object and all children. NOTE: This method\u2026",
       "_origin": "ast",
       "community": 57,
-      "community_name": "subprocess_utils.py",
+      "community_name": "._run_tree_init",
       "file_type": "rationale",
-      "norm_label": "runs command (waiting for it to finish) and returns output as subprocess...",
-      "source_file": "subprocess_utils.py",
-      "source_location": "L75"
-    },
-    {
-      "id": "subprocess_utils_rationale_95",
-      "label": "runs command (waiting for it to finihs) and returns output as string.\u2026",
-      "_origin": "ast",
-      "community": 57,
-      "community_name": "subprocess_utils.py",
-      "file_type": "rationale",
-      "norm_label": "runs command (waiting for it to finihs) and returns output as string....",
-      "source_file": "subprocess_utils.py",
-      "source_location": "L95"
+      "norm_label": "manually trigger tree_init on this object and all children. note: this method...",
+      "source_file": "yaml_utils/pdyaml.py",
+      "source_location": "L261"
     },
     {
       "id": "yaml_utils_pdyaml_py_t",
@@ -16821,37 +16843,26 @@
       "source_location": "L363"
     },
     {
-      "id": "tests_test_release_py_fixture",
-      "label": "fixture",
+      "id": "yaml_utils_pdyaml",
+      "label": "pdyaml.py",
       "_origin": "ast",
       "community": 59,
-      "community_name": "shutil",
+      "community_name": "pdyaml.py",
       "file_type": "code",
-      "norm_label": "fixture",
-      "source_file": "",
-      "source_location": ""
+      "norm_label": "pdyaml.py",
+      "source_file": "yaml_utils/pdyaml.py",
+      "source_location": "L1"
     },
     {
-      "id": "file_utils_rationale_77",
-      "label": "Moves a single file. If new_name exists, it will be deleted before moving.",
+      "id": "yaml_utils_pdyaml_rationale_1",
+      "label": "PDYaml - A Pydantic BaseModel extension with YAML support and hierarchical\u2026",
       "_origin": "ast",
       "community": 59,
-      "community_name": "shutil",
+      "community_name": "pdyaml.py",
       "file_type": "rationale",
-      "norm_label": "moves a single file. if new_name exists, it will be deleted before moving.",
-      "source_file": "file_utils.py",
-      "source_location": "L77"
-    },
-    {
-      "id": "tests_test_release_rationale_38",
-      "label": "Use the Utils configuration in a disposable Git repository.",
-      "_origin": "ast",
-      "community": 59,
-      "community_name": "shutil",
-      "file_type": "rationale",
-      "norm_label": "use the utils configuration in a disposable git repository.",
-      "source_file": "tests/test_release.py",
-      "source_location": "L38"
+      "norm_label": "pdyaml - a pydantic basemodel extension with yaml support and hierarchical...",
+      "source_file": "yaml_utils/pdyaml.py",
+      "source_location": "L1"
     },
     {
       "id": "tests_test_crypto_utils_py_fixture",
@@ -17140,17 +17151,6 @@
       "source_location": "L496"
     },
     {
-      "id": "general_classes",
-      "label": "general_classes.py",
-      "_origin": "ast",
-      "community": 62,
-      "community_name": "TestGenObject",
-      "file_type": "code",
-      "norm_label": "general_classes.py",
-      "source_file": "general_classes.py",
-      "source_location": "L1"
-    },
-    {
       "id": "general_classes_rationale_10",
       "label": "Very general class to create a dummy object",
       "_origin": "ast",
@@ -17294,26 +17294,15 @@
       "source_location": "L74"
     },
     {
-      "id": "setup",
-      "label": "setup.py",
+      "id": "tests_test_subprocess_utils_rationale_84",
+      "label": "SubProcessPopenObject monitors process and captures output.",
       "_origin": "ast",
       "community": 65,
-      "community_name": "setup.py",
-      "file_type": "code",
-      "norm_label": "setup.py",
-      "source_file": "setup.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "setup_rationale_1",
-      "label": "Package the repository root so it also works as a Git submodule.",
-      "_origin": "ast",
-      "community": 65,
-      "community_name": "setup.py",
+      "community_name": "test_subprocess_popen_object",
       "file_type": "rationale",
-      "norm_label": "package the repository root so it also works as a git submodule.",
-      "source_file": "setup.py",
-      "source_location": "L1"
+      "norm_label": "subprocesspopenobject monitors process and captures output.",
+      "source_file": "tests/test_subprocess_utils.py",
+      "source_location": "L84"
     },
     {
       "id": "tests_test_date_utils_rationale_155",
@@ -17870,20 +17859,20 @@
       "label": "auth_utils.py",
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "code",
       "norm_label": "auth_utils.py",
       "source_file": "crypto_utils/auth_utils.py",
       "source_location": "L1"
     },
     {
-      "id": "crypto_utils_auth_utils_py_argumentparser",
-      "label": "ArgumentParser",
+      "id": "crypto_utils_auth_utils_py_namespace",
+      "label": "Namespace",
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "code",
-      "norm_label": "argumentparser",
+      "norm_label": "namespace",
       "source_file": "",
       "source_location": ""
     },
@@ -17892,62 +17881,18 @@
       "label": "T",
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "code",
       "norm_label": "t",
       "source_file": "",
       "source_location": ""
     },
     {
-      "id": "crypto_utils_init",
-      "label": "crypto_utils/__init__.py",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "code",
-      "norm_label": "crypto_utils/__init__.py",
-      "source_file": "crypto_utils/__init__.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "git_utils_auto_tag_py_argumentparser",
-      "label": "ArgumentParser",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "code",
-      "norm_label": "argumentparser",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "tests_test_crypto_utils",
-      "label": "test_crypto_utils.py",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "code",
-      "norm_label": "test_crypto_utils.py",
-      "source_file": "tests/test_crypto_utils.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "tests_test_yaml_utils",
-      "label": "test_yaml_utils.py",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "code",
-      "norm_label": "test_yaml_utils.py",
-      "source_file": "tests/test_yaml_utils.py",
-      "source_location": "L1"
-    },
-    {
       "id": "crypto_utils_auth_utils_rationale_1",
       "label": "Utilities for creating and updating authentication files.",
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "rationale",
       "norm_label": "utilities for creating and updating authentication files.",
       "source_file": "crypto_utils/auth_utils.py",
@@ -17958,29 +17903,51 @@
       "label": "Returns the credentials for the given name as a PDYaml object. This is a\u2026",
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "rationale",
       "norm_label": "returns the credentials for the given name as a pdyaml object. this is a...",
       "source_file": "crypto_utils/auth_utils.py",
       "source_location": "L137"
     },
     {
-      "id": "crypto_utils_auth_utils_rationale_204",
-      "label": "Create an argument parser. Should always have at least --debug option",
+      "id": "crypto_utils_auth_utils_rationale_169",
+      "label": "Creates a auth file with the given data.",
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "rationale",
-      "norm_label": "create an argument parser. should always have at least --debug option",
+      "norm_label": "creates a auth file with the given data.",
       "source_file": "crypto_utils/auth_utils.py",
-      "source_location": "L204"
+      "source_location": "L169"
+    },
+    {
+      "id": "crypto_utils_auth_utils_rationale_195",
+      "label": "Updates a auth file with the given data.",
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "auth_utils.py",
+      "file_type": "rationale",
+      "norm_label": "updates a auth file with the given data.",
+      "source_file": "crypto_utils/auth_utils.py",
+      "source_location": "L195"
+    },
+    {
+      "id": "crypto_utils_auth_utils_rationale_256",
+      "label": "Creates an auth config file from command line options and keyboard input.",
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "auth_utils.py",
+      "file_type": "rationale",
+      "norm_label": "creates an auth config file from command line options and keyboard input.",
+      "source_file": "crypto_utils/auth_utils.py",
+      "source_location": "L256"
     },
     {
       "id": "crypto_utils_auth_utils_rationale_32",
       "label": "Adds the given YAML file to the environment variable IBU_AUTH. If the\u2026",
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "rationale",
       "norm_label": "adds the given yaml file to the environment variable ibu_auth. if the...",
       "source_file": "crypto_utils/auth_utils.py",
@@ -17991,7 +17958,7 @@
       "label": "Returns the credentials dictionary from the environment variable. Raises\u2026",
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "rationale",
       "norm_label": "returns the credentials dictionary from the environment variable. raises...",
       "source_file": "crypto_utils/auth_utils.py",
@@ -18002,77 +17969,11 @@
       "label": "Returns the credentials for the given name. If name is not specified, then the\u2026",
       "_origin": "ast",
       "community": 76,
-      "community_name": "test_yaml_utils.py",
+      "community_name": "auth_utils.py",
       "file_type": "rationale",
       "norm_label": "returns the credentials for the given name. if name is not specified, then the...",
       "source_file": "crypto_utils/auth_utils.py",
       "source_location": "L90"
-    },
-    {
-      "id": "tests_test_crypto_utils_rationale_1",
-      "label": "Tests for crypto_utils module.",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "rationale",
-      "norm_label": "tests for crypto_utils module.",
-      "source_file": "tests/test_crypto_utils.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "tests_test_yaml_utils_rationale_1",
-      "label": "Tests for yaml_utils module (PDYaml).",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "rationale",
-      "norm_label": "tests for yaml_utils module (pdyaml).",
-      "source_file": "tests/test_yaml_utils.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "tests_test_yaml_utils_rationale_107",
-      "label": "Tests for from_yaml_file factory method.",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "rationale",
-      "norm_label": "tests for from_yaml_file factory method.",
-      "source_file": "tests/test_yaml_utils.py",
-      "source_location": "L107"
-    },
-    {
-      "id": "tests_test_yaml_utils_rationale_110",
-      "label": "Test loading from YAML file.",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "rationale",
-      "norm_label": "test loading from yaml file.",
-      "source_file": "tests/test_yaml_utils.py",
-      "source_location": "L110"
-    },
-    {
-      "id": "tests_test_yaml_utils_rationale_303",
-      "label": "Tests for read_yaml_file class method.",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "rationale",
-      "norm_label": "tests for read_yaml_file class method.",
-      "source_file": "tests/test_yaml_utils.py",
-      "source_location": "L303"
-    },
-    {
-      "id": "tests_test_yaml_utils_rationale_306",
-      "label": "Test reading from local file.",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "file_type": "rationale",
-      "norm_label": "test reading from local file.",
-      "source_file": "tests/test_yaml_utils.py",
-      "source_location": "L306"
     },
     {
       "id": "tests_test_general_rationale_222",
@@ -18108,59 +18009,26 @@
       "source_location": "L230"
     },
     {
-      "id": "general_py_path",
-      "label": "Path",
+      "id": "tests_test_general_rationale_307",
+      "label": "Tests for filter_string_rep_of_dict function.",
       "_origin": "ast",
       "community": 78,
-      "community_name": "json",
-      "file_type": "code",
-      "norm_label": "path",
-      "source_file": "",
-      "source_location": ""
+      "community_name": "TestFilterStringRepOfDict",
+      "file_type": "rationale",
+      "norm_label": "tests for filter_string_rep_of_dict function.",
+      "source_file": "tests/test_general.py",
+      "source_location": "L307"
     },
     {
-      "id": "general_rationale_551",
-      "label": "Dynamically load a class from a Python file. Useful for plugin systems where\u2026",
+      "id": "tests_test_general_rationale_310",
+      "label": "Test filters dictionary keys.",
       "_origin": "ast",
       "community": 78,
-      "community_name": "json",
+      "community_name": "TestFilterStringRepOfDict",
       "file_type": "rationale",
-      "norm_label": "dynamically load a class from a python file. useful for plugin systems where...",
-      "source_file": "general.py",
-      "source_location": "L551"
-    },
-    {
-      "id": "general_rationale_60",
-      "label": "Reads json from filename, dealing with both comments and trailing commas",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "json",
-      "file_type": "rationale",
-      "norm_label": "reads json from filename, dealing with both comments and trailing commas",
-      "source_file": "general.py",
-      "source_location": "L60"
-    },
-    {
-      "id": "general_rationale_73",
-      "label": "Reads json from string 'contents' dealing with both comments and trailing commas",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "json",
-      "file_type": "rationale",
-      "norm_label": "reads json from string 'contents' dealing with both comments and trailing commas",
-      "source_file": "general.py",
-      "source_location": "L73"
-    },
-    {
-      "id": "general_rationale_84",
-      "label": "Removes comments and trailing commas from JSON string",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "json",
-      "file_type": "rationale",
-      "norm_label": "removes comments and trailing commas from json string",
-      "source_file": "general.py",
-      "source_location": "L84"
+      "norm_label": "test filters dictionary keys.",
+      "source_file": "tests/test_general.py",
+      "source_location": "L310"
     },
     {
       "id": "tests_test_general_rationale_236",
@@ -18350,6 +18218,28 @@
       "source_location": "L477"
     },
     {
+      "id": "tests_test_date_utils",
+      "label": "test_date_utils.py",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "TestFirstDayOfNextMonth",
+      "file_type": "code",
+      "norm_label": "test_date_utils.py",
+      "source_file": "tests/test_date_utils.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_date_utils_rationale_1",
+      "label": "Tests for date_utils.py module.",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "TestFirstDayOfNextMonth",
+      "file_type": "rationale",
+      "norm_label": "tests for date_utils.py module.",
+      "source_file": "tests/test_date_utils.py",
+      "source_location": "L1"
+    },
+    {
       "id": "tests_test_date_utils_rationale_182",
       "label": "Tests for first_day_of_next_month function.",
       "_origin": "ast",
@@ -18526,6 +18416,28 @@
       "source_location": "L123"
     },
     {
+      "id": "tests_test_regex_utils",
+      "label": "test_regex_utils.py",
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "TestNonDigitRe",
+      "file_type": "code",
+      "norm_label": "test_regex_utils.py",
+      "source_file": "tests/test_regex_utils.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_regex_utils_rationale_1",
+      "label": "Tests for regex_utils.py module.",
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "TestNonDigitRe",
+      "file_type": "rationale",
+      "norm_label": "tests for regex_utils.py module.",
+      "source_file": "tests/test_regex_utils.py",
+      "source_location": "L1"
+    },
+    {
       "id": "tests_test_regex_utils_rationale_130",
       "label": "Tests for NON_DIGIT_RE pattern.",
       "_origin": "ast",
@@ -18592,6 +18504,17 @@
       "source_location": "L333"
     },
     {
+      "id": "enumerate",
+      "label": "enumerate.py",
+      "_origin": "ast",
+      "community": 88,
+      "community_name": "re",
+      "file_type": "code",
+      "norm_label": "enumerate.py",
+      "source_file": "enumerate.py",
+      "source_location": "L1"
+    },
+    {
       "id": "general_py_pattern",
       "label": "Pattern",
       "_origin": "ast",
@@ -18611,6 +18534,17 @@
       "file_type": "code",
       "norm_label": "regex_utils.py",
       "source_file": "regex_utils.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "enumerate_rationale_1",
+      "label": "C++ style enum with more functionality than Python 3's enum. Also includes\u2026",
+      "_origin": "ast",
+      "community": 88,
+      "community_name": "re",
+      "file_type": "rationale",
+      "norm_label": "c++ style enum with more functionality than python 3's enum. also includes...",
+      "source_file": "enumerate.py",
       "source_location": "L1"
     },
     {
@@ -18733,6 +18667,28 @@
       "norm_label": "returns a dictionary of keys from the ibu_aesgcm environment variable",
       "source_file": "crypto_utils/crypto_utils.py",
       "source_location": "L88"
+    },
+    {
+      "id": "general_rationale_406",
+      "label": "Compresses a string using gzip and encodes it with base64. Returns The\u2026",
+      "_origin": "ast",
+      "community": 89,
+      "community_name": "crypto_utils.py",
+      "file_type": "rationale",
+      "norm_label": "compresses a string using gzip and encodes it with base64. returns the...",
+      "source_file": "general.py",
+      "source_location": "L406"
+    },
+    {
+      "id": "general_rationale_421",
+      "label": "Decompresses a base64-encoded string that was compressed with gzip. Returns The\u2026",
+      "_origin": "ast",
+      "community": 89,
+      "community_name": "crypto_utils.py",
+      "file_type": "rationale",
+      "norm_label": "decompresses a base64-encoded string that was compressed with gzip. returns the...",
+      "source_file": "general.py",
+      "source_location": "L421"
     },
     {
       "id": "cache_utils_py_any",
@@ -19054,26 +19010,26 @@
       "source_location": "L96"
     },
     {
-      "id": "tests_test_general_rationale_389",
-      "label": "Tests for decompress_and_decode_from_base64 function.",
+      "id": "tests_test_yaml_utils_rationale_107",
+      "label": "Tests for from_yaml_file factory method.",
       "_origin": "ast",
       "community": 96,
-      "community_name": "TestDecompressAndDecodeFromBase64",
+      "community_name": "TestFromYamlFile",
       "file_type": "rationale",
-      "norm_label": "tests for decompress_and_decode_from_base64 function.",
-      "source_file": "tests/test_general.py",
-      "source_location": "L389"
+      "norm_label": "tests for from_yaml_file factory method.",
+      "source_file": "tests/test_yaml_utils.py",
+      "source_location": "L107"
     },
     {
-      "id": "tests_test_general_rationale_392",
-      "label": "Test compress and decompress round trip.",
+      "id": "tests_test_yaml_utils_rationale_110",
+      "label": "Test loading from YAML file.",
       "_origin": "ast",
       "community": 96,
-      "community_name": "TestDecompressAndDecodeFromBase64",
+      "community_name": "TestFromYamlFile",
       "file_type": "rationale",
-      "norm_label": "test compress and decompress round trip.",
-      "source_file": "tests/test_general.py",
-      "source_location": "L392"
+      "norm_label": "test loading from yaml file.",
+      "source_file": "tests/test_yaml_utils.py",
+      "source_location": "L110"
     },
     {
       "id": "yaml_utils_pdyaml_py_any",
@@ -19107,6 +19063,28 @@
       "norm_label": "serialize the model to a yaml string. this is a convenience method that...",
       "source_file": "yaml_utils/pdyaml.py",
       "source_location": "L285"
+    },
+    {
+      "id": "tests_test_yaml_utils_rationale_303",
+      "label": "Tests for read_yaml_file class method.",
+      "_origin": "ast",
+      "community": 98,
+      "community_name": "TestReadYamlFile",
+      "file_type": "rationale",
+      "norm_label": "tests for read_yaml_file class method.",
+      "source_file": "tests/test_yaml_utils.py",
+      "source_location": "L303"
+    },
+    {
+      "id": "tests_test_yaml_utils_rationale_306",
+      "label": "Test reading from local file.",
+      "_origin": "ast",
+      "community": 98,
+      "community_name": "TestReadYamlFile",
+      "file_type": "rationale",
+      "norm_label": "test reading from local file.",
+      "source_file": "tests/test_yaml_utils.py",
+      "source_location": "L306"
     },
     {
       "id": "tests_test_file_utils_rationale_137",
@@ -21643,212 +21621,6 @@
       "source_url": null
     },
     {
-      "id": "conda_recipe_meta_package_metadata",
-      "label": "Conda ionbus-utils distribution metadata",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "Package name ionbus-utils; version from GIT_DESCRIBE_TAG or 0.0.0; source from parent directory; MIT license.",
-      "file_type": "concept",
-      "norm_label": "conda ionbus-utils distribution metadata",
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L1",
-      "source_url": null
-    },
-    {
-      "id": "conda_recipe_meta_runtime_dependencies",
-      "label": "Conda runtime dependencies",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "Python >=3.9,<3.14 plus cryptography, duckdb, packaging, pandas, polars, pyarrow, pydantic, pyyaml, requests, setuptools and typing_extensions.",
-      "file_type": "concept",
-      "norm_label": "conda runtime dependencies",
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L21",
-      "source_url": null
-    },
-    {
-      "id": "conda_recipe_meta_import_smoke_test",
-      "label": "Conda ionbus_utils import smoke test",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "Recipe test imports ionbus_utils.",
-      "file_type": "concept",
-      "norm_label": "conda ionbus_utils import smoke test",
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L37",
-      "source_url": null
-    },
-    {
-      "id": "requirements_runtime_dependencies",
-      "label": "Pip runtime dependency constraints",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "Requires cryptography>=44, duckdb>=0.10, packaging>=23.1, pandas>=1.3, polars, pyarrow>=16.0.1, pydantic>=2.7.2, PyYAML>=6.0.1, requests~=2.31, setuptools and typing-extensions>=4.7.1.",
-      "file_type": "concept",
-      "norm_label": "pip runtime dependency constraints",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L1",
-      "source_url": null
-    },
-    {
-      "id": "conda_recipe_meta_compatibility_backports",
-      "label": "Conda conditional Python backports",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "backports.strenum for Python <3.11 and eval-type-backport for Python <3.10.",
-      "file_type": "concept",
-      "norm_label": "conda conditional python backports",
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L34",
-      "source_url": null
-    },
-    {
-      "id": "requirements_cryptography_dependency",
-      "label": "cryptography runtime dependency",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "cryptography>=44.0 declared.",
-      "file_type": "concept",
-      "norm_label": "cryptography runtime dependency",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L1",
-      "source_url": null
-    },
-    {
-      "id": "requirements_python_backports",
-      "label": "Pip conditional Python backports",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "eval-type-backport for Python <3.10 and backports.strenum>=0.4.1 for Python <3.11.",
-      "file_type": "concept",
-      "norm_label": "pip conditional python backports",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L12",
-      "source_url": null
-    },
-    {
-      "id": "conda_recipe_meta_noarch_build",
-      "label": "Conda noarch pip build",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "noarch: python; build runs python -m pip install . -vv --no-deps --no-build-isolation.",
-      "file_type": "concept",
-      "norm_label": "conda noarch pip build",
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L11",
-      "source_url": null
-    },
-    {
-      "id": "requirements_pandas_dependency",
-      "label": "pandas runtime dependency",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "pandas>=1.3 is declared.",
-      "file_type": "concept",
-      "norm_label": "pandas runtime dependency",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L4",
-      "source_url": null
-    },
-    {
-      "id": "requirements_pydantic_yaml_dependencies",
-      "label": "Pydantic and PyYAML runtime dependencies",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "pydantic>=2.7.2 and PyYAML>=6.0.1 declared.",
-      "file_type": "concept",
-      "norm_label": "pydantic and pyyaml runtime dependencies",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L7",
-      "source_url": null
-    },
-    {
-      "id": "requirements_requests_dependency",
-      "label": "requests runtime dependency",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "description": "requests~=2.31 declared.",
-      "file_type": "concept",
-      "norm_label": "requests runtime dependency",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L9",
-      "source_url": null
-    },
-    {
-      "id": "conda_recipe_meta_document",
-      "label": "Conda package recipe",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "file_type": "document",
-      "norm_label": "conda package recipe",
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L1",
-      "source_url": null
-    },
-    {
-      "id": "requirements_document",
-      "label": "Python dependency requirements",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 98,
-      "community_name": "Pip runtime dependency constraints",
-      "contributor": null,
-      "file_type": "document",
-      "norm_label": "python dependency requirements",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L1",
-      "source_url": null
-    },
-    {
       "id": "ionbus_utils_yaml_utils_pdyaml",
       "label": "ionbus_utils_yaml_utils_pdyaml",
       "community": 101,
@@ -21860,24 +21632,13 @@
       "type": "external"
     },
     {
-      "id": "getpass",
-      "label": "getpass",
+      "id": "gzip",
+      "label": "gzip",
       "community": 11,
       "community_name": "os",
       "external": true,
       "file_type": "concept",
-      "norm_label": "getpass",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "glob",
-      "label": "glob",
-      "community": 11,
-      "community_name": "os",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "glob",
+      "norm_label": "gzip",
       "source_file": "",
       "type": "external"
     },
@@ -21893,46 +21654,13 @@
       "type": "external"
     },
     {
-      "id": "inspect",
-      "label": "inspect",
+      "id": "os",
+      "label": "os",
       "community": 11,
       "community_name": "os",
       "external": true,
       "file_type": "concept",
-      "norm_label": "inspect",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "socket",
-      "label": "socket",
-      "community": 11,
-      "community_name": "os",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "socket",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "traceback",
-      "label": "traceback",
-      "community": 11,
-      "community_name": "os",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "traceback",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "gzip",
-      "label": "gzip",
-      "community": 114,
-      "community_name": "gzip",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "gzip",
+      "norm_label": "os",
       "source_file": "",
       "type": "external"
     },
@@ -21948,39 +21676,6 @@
       "type": "external"
     },
     {
-      "id": "backports_strenum",
-      "label": "backports_strenum",
-      "community": 124,
-      "community_name": "sys",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "backports_strenum",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "sys",
-      "label": "sys",
-      "community": 124,
-      "community_name": "sys",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "sys",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ionbus_utils",
-      "label": "ionbus_utils",
-      "community": 126,
-      "community_name": "test_cache_utils.py",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ionbus_utils",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "ionbus_utils_cache_utils",
       "label": "ionbus_utils_cache_utils",
       "community": 126,
@@ -21988,17 +21683,6 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "ionbus_utils_cache_utils",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ionbus_utils_version",
-      "label": "ionbus_utils_version",
-      "community": 126,
-      "community_name": "test_cache_utils.py",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ionbus_utils_version",
       "source_file": "",
       "type": "external"
     },
@@ -22058,6 +21742,28 @@
       "type": "external"
     },
     {
+      "id": "ionbus_utils_crypto_utils_auth_utils",
+      "label": "ionbus_utils_crypto_utils_auth_utils",
+      "community": 17,
+      "community_name": "pathlib",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ionbus_utils_crypto_utils_auth_utils",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ionbus_utils_crypto_utils_crypto_utils",
+      "label": "ionbus_utils_crypto_utils_crypto_utils",
+      "community": 17,
+      "community_name": "pathlib",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ionbus_utils_crypto_utils_crypto_utils",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "ionbus_utils_enumerate",
       "label": "ionbus_utils_enumerate",
       "community": 17,
@@ -22091,13 +21797,13 @@
       "type": "external"
     },
     {
-      "id": "ionbus_utils_git_utils",
-      "label": "ionbus_utils_git_utils",
+      "id": "ionbus_utils_group_utils",
+      "label": "ionbus_utils_group_utils",
       "community": 17,
       "community_name": "pathlib",
       "external": true,
       "file_type": "concept",
-      "norm_label": "ionbus_utils_git_utils",
+      "norm_label": "ionbus_utils_group_utils",
       "source_file": "",
       "type": "external"
     },
@@ -22113,6 +21819,17 @@
       "type": "external"
     },
     {
+      "id": "ionbus_utils_yaml_utils",
+      "label": "ionbus_utils_yaml_utils",
+      "community": 17,
+      "community_name": "pathlib",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ionbus_utils_yaml_utils",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "logging",
       "label": "logging",
       "community": 17,
@@ -22124,17 +21841,6 @@
       "type": "external"
     },
     {
-      "id": "os",
-      "label": "os",
-      "community": 17,
-      "community_name": "pathlib",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "os",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "pathlib",
       "label": "pathlib",
       "community": 17,
@@ -22142,6 +21848,17 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "pathlib",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "pytest",
+      "label": "pytest",
+      "community": 17,
+      "community_name": "pathlib",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "pytest",
       "source_file": "",
       "type": "external"
     },
@@ -22190,13 +21907,35 @@
       "type": "external"
     },
     {
-      "id": "datetime",
-      "label": "datetime",
+      "id": "argparse",
+      "label": "argparse",
       "community": 20,
-      "community_name": "test_time_utils.py",
+      "community_name": "argparse",
       "external": true,
       "file_type": "concept",
-      "norm_label": "datetime",
+      "norm_label": "argparse",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ionbus_utils_git_utils",
+      "label": "ionbus_utils_git_utils",
+      "community": 20,
+      "community_name": "argparse",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ionbus_utils_git_utils",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "typing",
+      "label": "typing",
+      "community": 20,
+      "community_name": "argparse",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "typing",
       "source_file": "",
       "type": "external"
     },
@@ -22212,17 +21951,6 @@
       "type": "external"
     },
     {
-      "id": "pytest",
-      "label": "pytest",
-      "community": 25,
-      "community_name": "pytest",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "pytest",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "unittest_mock",
       "label": "unittest_mock",
       "community": 25,
@@ -22230,6 +21958,17 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "unittest_mock",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "getpass",
+      "label": "getpass",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "getpass",
       "source_file": "",
       "type": "external"
     },
@@ -22245,6 +21984,17 @@
       "type": "external"
     },
     {
+      "id": "inspect",
+      "label": "inspect",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "inspect",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "pwd",
       "label": "pwd",
       "community": 26,
@@ -22256,24 +22006,35 @@
       "type": "external"
     },
     {
-      "id": "subprocess",
-      "label": "subprocess",
+      "id": "socket",
+      "label": "socket",
       "community": 26,
       "community_name": "group_utils.py",
       "external": true,
       "file_type": "concept",
-      "norm_label": "subprocess",
+      "norm_label": "socket",
       "source_file": "",
       "type": "external"
     },
     {
-      "id": "ionbus_utils_date_utils",
-      "label": "ionbus_utils_date_utils",
+      "id": "traceback",
+      "label": "traceback",
+      "community": 26,
+      "community_name": "group_utils.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "traceback",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "glob",
+      "label": "glob",
       "community": 29,
       "community_name": "cache_utils.py",
       "external": true,
       "file_type": "concept",
-      "norm_label": "ionbus_utils_date_utils",
+      "norm_label": "glob",
       "source_file": "",
       "type": "external"
     },
@@ -22285,28 +22046,6 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "ionbus_utils_time_utils",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "threading",
-      "label": "threading",
-      "community": 29,
-      "community_name": "cache_utils.py",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "threading",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "numpy",
-      "label": "numpy",
-      "community": 3,
-      "community_name": "time_utils.py",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "numpy",
       "source_file": "",
       "type": "external"
     },
@@ -22377,17 +22116,6 @@
       "type": "external"
     },
     {
-      "id": "ionbus_utils_group_utils",
-      "label": "ionbus_utils_group_utils",
-      "community": 30,
-      "community_name": "general.py",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ionbus_utils_group_utils",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "ionbus_utils_general_classes",
       "label": "ionbus_utils_general_classes",
       "community": 33,
@@ -22410,6 +22138,17 @@
       "type": "external"
     },
     {
+      "id": "shutil",
+      "label": "shutil",
+      "community": 37,
+      "community_name": "test_release.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "shutil",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "ionbus_utils_general",
       "label": "ionbus_utils_general",
       "community": 38,
@@ -22417,17 +22156,6 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "ionbus_utils_general",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ionbus_utils_regex_utils",
-      "label": "ionbus_utils_regex_utils",
-      "community": 4,
-      "community_name": "pandas",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ionbus_utils_regex_utils",
       "source_file": "",
       "type": "external"
     },
@@ -22443,46 +22171,13 @@
       "type": "external"
     },
     {
-      "id": "pydantic",
-      "label": "pydantic",
-      "community": 41,
-      "community_name": "typing",
+      "id": "subprocess",
+      "label": "subprocess",
+      "community": 44,
+      "community_name": "test_agent_skill_packaging.py",
       "external": true,
       "file_type": "concept",
-      "norm_label": "pydantic",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "urllib_parse",
-      "label": "urllib_parse",
-      "community": 41,
-      "community_name": "typing",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "urllib_parse",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "urllib_request",
-      "label": "urllib_request",
-      "community": 41,
-      "community_name": "typing",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "urllib_request",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "yaml",
-      "label": "yaml",
-      "community": 41,
-      "community_name": "typing",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "yaml",
+      "norm_label": "subprocess",
       "source_file": "",
       "type": "external"
     },
@@ -22509,10 +22204,54 @@
       "type": "external"
     },
     {
+      "id": "datetime",
+      "label": "datetime",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "datetime",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ionbus_utils",
+      "label": "ionbus_utils",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ionbus_utils",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ionbus_utils_version",
+      "label": "ionbus_utils_version",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ionbus_utils_version",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "numpy",
+      "label": "numpy",
+      "community": 5,
+      "community_name": "test_pandas_utils.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "numpy",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "signal",
       "label": "signal",
-      "community": 57,
-      "community_name": "subprocess_utils.py",
+      "community": 52,
+      "community_name": "popen",
       "external": true,
       "file_type": "concept",
       "norm_label": "signal",
@@ -22520,112 +22259,101 @@
       "type": "external"
     },
     {
-      "id": "shutil",
-      "label": "shutil",
+      "id": "pydantic",
+      "label": "pydantic",
       "community": 59,
-      "community_name": "shutil",
+      "community_name": "pdyaml.py",
       "external": true,
       "file_type": "concept",
-      "norm_label": "shutil",
+      "norm_label": "pydantic",
       "source_file": "",
       "type": "external"
     },
     {
-      "id": "typing",
-      "label": "typing",
-      "community": 62,
-      "community_name": "TestGenObject",
+      "id": "threading",
+      "label": "threading",
+      "community": 59,
+      "community_name": "pdyaml.py",
       "external": true,
       "file_type": "concept",
-      "norm_label": "typing",
+      "norm_label": "threading",
       "source_file": "",
       "type": "external"
     },
     {
-      "id": "ionbus_build_files",
-      "label": "ionbus_build_files",
-      "community": 65,
-      "community_name": "setup.py",
+      "id": "urllib_parse",
+      "label": "urllib_parse",
+      "community": 59,
+      "community_name": "pdyaml.py",
       "external": true,
       "file_type": "concept",
-      "norm_label": "ionbus_build_files",
+      "norm_label": "urllib_parse",
       "source_file": "",
       "type": "external"
     },
     {
-      "id": "ionbus_build_version",
-      "label": "ionbus_build_version",
-      "community": 65,
-      "community_name": "setup.py",
+      "id": "urllib_request",
+      "label": "urllib_request",
+      "community": 59,
+      "community_name": "pdyaml.py",
       "external": true,
       "file_type": "concept",
-      "norm_label": "ionbus_build_version",
+      "norm_label": "urllib_request",
       "source_file": "",
       "type": "external"
     },
     {
-      "id": "setuptools",
-      "label": "setuptools",
-      "community": 65,
-      "community_name": "setup.py",
+      "id": "yaml",
+      "label": "yaml",
+      "community": 59,
+      "community_name": "pdyaml.py",
       "external": true,
       "file_type": "concept",
-      "norm_label": "setuptools",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "argparse",
-      "label": "argparse",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "argparse",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ionbus_utils_crypto_utils_auth_utils",
-      "label": "ionbus_utils_crypto_utils_auth_utils",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ionbus_utils_crypto_utils_auth_utils",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ionbus_utils_crypto_utils_crypto_utils",
-      "label": "ionbus_utils_crypto_utils_crypto_utils",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ionbus_utils_crypto_utils_crypto_utils",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ionbus_utils_yaml_utils",
-      "label": "ionbus_utils_yaml_utils",
-      "community": 76,
-      "community_name": "test_yaml_utils.py",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ionbus_utils_yaml_utils",
+      "norm_label": "yaml",
       "source_file": "",
       "type": "external"
     },
     {
       "id": "json",
       "label": "json",
-      "community": 78,
-      "community_name": "json",
+      "community": 76,
+      "community_name": "auth_utils.py",
       "external": true,
       "file_type": "concept",
       "norm_label": "json",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ionbus_utils_date_utils",
+      "label": "ionbus_utils_date_utils",
+      "community": 82,
+      "community_name": "TestFirstDayOfNextMonth",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ionbus_utils_date_utils",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ionbus_utils_regex_utils",
+      "label": "ionbus_utils_regex_utils",
+      "community": 86,
+      "community_name": "TestNonDigitRe",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ionbus_utils_regex_utils",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "backports_strenum",
+      "label": "backports_strenum",
+      "community": 88,
+      "community_name": "re",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "backports_strenum",
       "source_file": "",
       "type": "external"
     },
@@ -22637,6 +22365,17 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "re",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "sys",
+      "label": "sys",
+      "community": 88,
+      "community_name": "re",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "sys",
       "source_file": "",
       "type": "external"
     },
@@ -22993,14 +22732,14 @@
           "confidence": "EXTRACTED",
           "confidence_score": 1.0,
           "source_file": "tests/test_agent_skill_packaging.py",
-          "source_location": "L198"
+          "source_location": "L199"
         }
       ],
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L164",
+      "source_location": "L165",
       "weight": 1.0
     },
     {
@@ -25862,7 +25601,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L184",
+      "source_location": "L185",
       "weight": 1.0
     },
     {
@@ -25874,7 +25613,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L141",
+      "source_location": "L142",
       "weight": 1.0
     },
     {
@@ -29886,42 +29625,6 @@
       "weight": 1.0
     },
     {
-      "source": "setup",
-      "target": "ionbus_build_files",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "setup.py",
-      "source_location": "L5",
-      "weight": 1.0
-    },
-    {
-      "source": "setup",
-      "target": "ionbus_build_version",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "setup.py",
-      "source_location": "L6",
-      "weight": 1.0
-    },
-    {
-      "source": "setup",
-      "target": "setuptools",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "setup.py",
-      "source_location": "L7",
-      "weight": 1.0
-    },
-    {
       "source": "subprocess_utils",
       "target": "ionbus_utils_base_utils",
       "relation": "imports_from",
@@ -31742,7 +31445,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L152",
+      "source_location": "L153",
       "weight": 1.0
     },
     {
@@ -31754,7 +31457,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L124",
+      "source_location": "L125",
       "weight": 1.0
     },
     {
@@ -34897,7 +34600,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L124",
+      "source_location": "L125",
       "weight": 1.0
     },
     {
@@ -34908,7 +34611,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L152",
+      "source_location": "L153",
       "weight": 1.0
     },
     {
@@ -43162,17 +42865,6 @@
       "weight": 1.0
     },
     {
-      "source": "setup_rationale_1",
-      "target": "setup",
-      "relation": "rationale_for",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "setup.py",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
       "source": "subprocess_utils_rationale_1",
       "target": "subprocess_utils",
       "relation": "rationale_for",
@@ -43371,25 +43063,25 @@
       "weight": 1.0
     },
     {
-      "source": "tests_test_agent_skill_packaging_rationale_127",
+      "source": "tests_test_agent_skill_packaging_rationale_128",
       "target": "tests_test_agent_skill_packaging_test_guide_and_linked_resource_readable_from_wheel",
       "relation": "rationale_for",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L127",
+      "source_location": "L128",
       "weight": 1.0
     },
     {
-      "source": "tests_test_agent_skill_packaging_rationale_155",
+      "source": "tests_test_agent_skill_packaging_rationale_156",
       "target": "tests_test_agent_skill_packaging_test_editable_install_reads_source_guides",
       "relation": "rationale_for",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/test_agent_skill_packaging.py",
-      "source_location": "L155",
+      "source_location": "L156",
       "weight": 1.0
     },
     {
@@ -49380,18 +49072,6 @@
       "weight": 0.2
     },
     {
-      "source": "conda_recipe_meta_noarch_build",
-      "target": "conda_recipe_meta_package_metadata",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "description": "Build installs the local source package.",
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L11",
-      "weight": 1.0
-    },
-    {
       "source": "time_utils_datetime_date_time_contract",
       "target": "time_utils_timezone_contract",
       "relation": "references",
@@ -49536,66 +49216,6 @@
       "weight": 1.0
     },
     {
-      "source": "requirements_runtime_dependencies",
-      "target": "requirements_cryptography_dependency",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "description": "Pip dependency list contains cryptography.",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L1",
-      "weight": 1.0
-    },
-    {
-      "source": "requirements_runtime_dependencies",
-      "target": "requirements_pandas_dependency",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "description": "Pip dependency list contains pandas.",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L1",
-      "weight": 1.0
-    },
-    {
-      "source": "requirements_runtime_dependencies",
-      "target": "requirements_pydantic_yaml_dependencies",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "description": "Pip dependency list contains pydantic and PyYAML.",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L1",
-      "weight": 1.0
-    },
-    {
-      "source": "requirements_runtime_dependencies",
-      "target": "requirements_requests_dependency",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "description": "Pip dependency list contains requests.",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L1",
-      "weight": 1.0
-    },
-    {
-      "source": "requirements_runtime_dependencies",
-      "target": "requirements_python_backports",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "description": "Pip requirement list contains conditional backports.",
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L1",
-      "weight": 1.0
-    },
-    {
       "source": "logging_multiprocess_initialization",
       "target": "logging_setup_logger_format_contract",
       "relation": "references",
@@ -49605,18 +49225,6 @@
       "description": "Process-pool initializer calls formatter setup with update_format=True.",
       "source_file": "logging.md",
       "source_location": "logging.md:L117",
-      "weight": 1.0
-    },
-    {
-      "source": "conda_recipe_meta_runtime_dependencies",
-      "target": "conda_recipe_meta_compatibility_backports",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "description": "Run dependencies include conditional backports.",
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L21",
       "weight": 1.0
     },
     {
@@ -50707,61 +50315,6 @@
       "weight": 1.0
     },
     {
-      "source": "conda_recipe_meta_document",
-      "target": "conda_recipe_meta_package_metadata",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L1",
-      "weight": 1.0
-    },
-    {
-      "source": "conda_recipe_meta_document",
-      "target": "conda_recipe_meta_noarch_build",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L11",
-      "weight": 1.0
-    },
-    {
-      "source": "conda_recipe_meta_document",
-      "target": "conda_recipe_meta_runtime_dependencies",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L21",
-      "weight": 1.0
-    },
-    {
-      "source": "conda_recipe_meta_document",
-      "target": "conda_recipe_meta_compatibility_backports",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L34",
-      "weight": 1.0
-    },
-    {
-      "source": "conda_recipe_meta_document",
-      "target": "conda_recipe_meta_import_smoke_test",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L37",
-      "weight": 1.0
-    },
-    {
       "source": "crypto_utils_readme_document",
       "target": "crypto_utils_readme_typed_credentials",
       "relation": "references",
@@ -51719,72 +51272,6 @@
       "weight": 1.0
     },
     {
-      "source": "requirements_document",
-      "target": "requirements_cryptography_dependency",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L1",
-      "weight": 1.0
-    },
-    {
-      "source": "requirements_document",
-      "target": "requirements_runtime_dependencies",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L1",
-      "weight": 1.0
-    },
-    {
-      "source": "requirements_document",
-      "target": "requirements_python_backports",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L12",
-      "weight": 1.0
-    },
-    {
-      "source": "requirements_document",
-      "target": "requirements_pandas_dependency",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L4",
-      "weight": 1.0
-    },
-    {
-      "source": "requirements_document",
-      "target": "requirements_pydantic_yaml_dependencies",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L7",
-      "weight": 1.0
-    },
-    {
-      "source": "requirements_document",
-      "target": "requirements_requests_dependency",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "requirements.txt",
-      "source_location": "requirements.txt:L9",
-      "weight": 1.0
-    },
-    {
       "source": "subprocess_utils_document",
       "target": "subprocess_utils_vetted_commands",
       "relation": "references",
@@ -52176,18 +51663,6 @@
       "weight": 0.95
     },
     {
-      "source": "conda_recipe_meta_compatibility_backports",
-      "target": "requirements_python_backports",
-      "relation": "semantically_similar_to",
-      "_origin": "semantic",
-      "confidence": "INFERRED",
-      "confidence_score": 0.95,
-      "description": "Both use matching Python-version conditions for eval-type-backport and backports.strenum.",
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L34",
-      "weight": 0.95
-    },
-    {
       "source": "cache_utils_load_cache_contract",
       "target": "time_utils_ensure_time_contract",
       "relation": "conceptually_related_to",
@@ -52197,30 +51672,6 @@
       "description": "Cache callback scheduling accepts documented TimeType; the time guide defines its conversion semantics.",
       "source_file": "cache_utils.md",
       "source_location": "cache_utils.md:L26",
-      "weight": 0.95
-    },
-    {
-      "source": "conda_recipe_meta_runtime_dependencies",
-      "target": "requirements_runtime_dependencies",
-      "relation": "semantically_similar_to",
-      "_origin": "semantic",
-      "confidence": "INFERRED",
-      "confidence_score": 0.95,
-      "description": "Conda and pip encode the same public runtime dependency set with installer-specific syntax.",
-      "source_file": "conda-recipe/meta.yaml",
-      "source_location": "conda-recipe\\meta.yaml:L21",
-      "weight": 0.95
-    },
-    {
-      "source": "pandas_utils_rollup_contract",
-      "target": "requirements_pandas_dependency",
-      "relation": "conceptually_related_to",
-      "_origin": "semantic",
-      "confidence": "INFERRED",
-      "confidence_score": 0.95,
-      "description": "Pandas runtime dependency supports documented DataFrame aggregation.",
-      "source_file": "pandas_utils.md",
-      "source_location": "pandas_utils.md:L61",
       "weight": 0.95
     },
     {
@@ -52586,5 +52037,5 @@
       "source_file": "APS_todo.md"
     }
   ],
-  "built_at_commit": "4651c731d3df1f6899771a268741da4edfb08d1f"
+  "built_at_commit": "b28a7274f5192467137fc4170b3e62a8a18e9df3"
 }

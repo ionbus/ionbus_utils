@@ -8,10 +8,10 @@ install: `pip install ionbus-utils` or `conda install -c ionbus ionbus-utils`
 
 Use Python 3.9+ for wheels and Git submodules. Builds from source,
 editable installs and releases require Python 3.11+. The repository
-root is the package. Keep that layout and install `requirements.txt`
+root is the package. Keep that layout and install the runtime dependencies from `pyproject.toml`
 for raw submodules. The base `ionbus-build>=0.0.1.0,<2` dependency
 supplies version calculations at runtime. The release extra is for
-maintainers only. Builds require `ionbus-build>=1.0.2.0,<2`.
+maintainers only. Builds require `ionbus-build>=1.1.0.0,<2`.
 Keep package file selection in `[tool.ionbus-build]` in `pyproject.toml`.
 
 Read this installed guide with `python -m ionbus_utils.agent_skill show ionbus_utils`.
