@@ -103,8 +103,6 @@ def test_wheel_and_sdist_package_guides_without_graph_outputs(
         assert "ionbus_utils/setup.py" not in names
     for resource in resources:
         assert "ionbus_utils/" + resource in names
-    # Development-file exclusions apply to the runtime wheel. A source archive
-    # can contain tests; generated Graphify outputs must be absent from both.
     assert not any(
         "graphify-out" in name or "/tests/" in name for name in names
     )
@@ -117,7 +115,10 @@ def test_wheel_and_sdist_package_guides_without_graph_outputs(
     assert {"requirements.txt", "_version.py"} <= source_names
     for resource in resources:
         assert resource in source_names
-    assert not any("graphify-out" in name for name in source_names)
+    assert "MANIFEST.in" not in source_names
+    assert not any(
+        name.startswith(("graphify-out/", "tests/")) for name in source_names
+    )
 
 
 def test_guide_and_linked_resource_readable_from_wheel(

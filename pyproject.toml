@@ -1,7 +1,7 @@
 # cSpell: disable
 
 [build-system]
-requires = ["setuptools>=71", "wheel", "ionbus-build>=0.0.1.0,<2"]
+requires = ["setuptools>=84", "wheel", "ionbus-build>=1.0.2.0,<2"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -20,7 +20,21 @@ classifiers = [
 dynamic = ["dependencies", "version"]
 
 [tool.ionbus-build]
-profile = "ionbus"
+conda_channels = ["conda-forge", "ionbus"]
+anaconda_user = "ionbus"
+include_readmes = true
+exclude_directories = ["tests", "graphify-out", "tools"]
+include_files = [
+    "resources/*.pem",
+    "resources/*.pkl.gz",
+    "RELEASING.md",
+    "logging.md",
+    "cache_utils.md",
+    "file_utils.md",
+    "pandas_utils.md",
+    "subprocess_utils.md",
+    "time_utils.md",
+]
 
 [tool.setuptools.dynamic]
 dependencies = {file = ["requirements.txt"]}

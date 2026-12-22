@@ -33,6 +33,10 @@ Source builds and editable installs require Python 3.11 or later.
 build version and the version calculations behind the existing Git API.
 See [Releasing IonBus Utils](RELEASING.md) for package-specific checks.
 
+Source builds use IonBus Build 1.0.2.0 or later in the 1.x series.
+Edit `[tool.ionbus-build]` in `pyproject.toml` to change which files ship
+in the wheel and source distribution.
+
 For a new release, follow the [IonBus Build release guide](https://github.com/ionbus/ionbus_build#build-and-publish).
 From the repository root on Python 3.11+, preview the release with
 `ionbus-build release all --tag --push --dry-run`. When ready to build,

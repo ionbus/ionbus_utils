@@ -11,7 +11,8 @@ editable installs and releases require Python 3.11+. The repository
 root is the package. Keep that layout and install `requirements.txt`
 for raw submodules. The base `ionbus-build>=0.0.1.0,<2` dependency
 supplies version calculations at runtime. The release extra is for
-maintainers only.
+maintainers only. Builds require `ionbus-build>=1.0.2.0,<2`.
+Keep package file selection in `[tool.ionbus-build]` in `pyproject.toml`.
 
 Read this installed guide with `python -m ionbus_utils.agent_skill show ionbus_utils`.
 For skill installation and resource access, see
